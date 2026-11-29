@@ -27,14 +27,14 @@ export default function ProjectScreens({ projects, isDark, filterKey }) {
   // Subtle 3D curved monitor angles: Left tilted right, Center straight & elevated, Right tilted left
   const getSlotStyle = (index) => {
     if (index === 0)
-      return "lg:[transform:perspective(1200px)_rotateY(10deg)_translateY(8px)]";
+      return "lg:[transform:perspective(1200px)_rotateY(12deg)_translateY(6px)]";
     if (index === 1)
-      return "lg:[transform:perspective(1200px)_translateZ(20px)_translateY(-6px)] lg:scale-[1.03] z-20";
-    return "lg:[transform:perspective(1200px)_rotateY(-10deg)_translateY(8px)]";
+      return "lg:[transform:perspective(1200px)_translateZ(10px)_translateY(-4px)] lg:scale-[1.02] z-20";
+    return "lg:[transform:perspective(1200px)_rotateY(-12deg)_translateY(6px)]";
   };
 
   return (
-    <div className="w-full max-w-[1320px] mx-auto px-4 md:px-8">
+    <div className="w-full max-w-[980px] mx-auto px-4 md:px-6 lg:scale-[0.94]">
       <AnimatePresence mode="wait">
         <motion.div
           key={filterKey}
@@ -55,7 +55,7 @@ export default function ProjectScreens({ projects, isDark, filterKey }) {
                 {project ? (
                   <div
                     onClick={(e) => handleCardClick(project.slug, e)}
-                    className="group relative h-full rounded-[24px] p-[2px] cursor-pointer select-none transition-all duration-300 hover:-translate-y-1.5"
+                    className="group relative h-full rounded-[24px] p-[2px] overflow-hidden cursor-pointer select-none transition-all duration-300 hover:-translate-y-1.5"
                   >
                     {/* Moving Neon Border */}
                     <div className="glow-card-border rounded-[24px]" />
