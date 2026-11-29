@@ -4,7 +4,6 @@ import { FiArrowRight, FiGrid, FiLayers } from "react-icons/fi";
 export default function SideWallPortals({
   isDark,
   totalCount,
-  isCardHovered,
   companyCount,
   internshipCount,
   personalCount,
@@ -12,10 +11,6 @@ export default function SideWallPortals({
   const navigate = useNavigate();
 
   const portalBase = `hidden xl:flex flex-col justify-between absolute top-8 bottom-28 w-[145px] 2xl:w-[205px] rounded-2xl p-4 border cursor-pointer select-none transition-all duration-500 z-20 group`;
-
-  const idleStyle = isDark
-    ? "opacity-35 hover:opacity-100 bg-[#0d0724]/40 border-indigo-500/20 text-indigo-200"
-    : "opacity-45 hover:opacity-100 bg-white/40 border-indigo-400/30 text-slate-700";
 
   const activeGlowLeft = isDark
     ? "opacity-95 bg-[#0d0726]/80 border-cyan-400/60 shadow-[0_0_35px_rgba(34,211,238,0.22)] text-white"
@@ -31,9 +26,7 @@ export default function SideWallPortals({
       <div
         onClick={() => navigate("/projects")}
         style={{ transform: "perspective(900px) rotateY(16deg)" }}
-        className={`${portalBase} left-3 2xl:left-8 origin-left ${
-          isCardHovered ? activeGlowLeft : idleStyle
-        } hover:border-cyan-400 hover:shadow-[0_0_40px_rgba(34,211,238,0.35)]`}
+        className={`${portalBase} left-3 2xl:left-8 origin-left ${activeGlowLeft} hover:border-cyan-400 hover:shadow-[0_0_45px_rgba(34,211,238,0.4)] hover:scale-[1.03]`}
       >
         <div className="space-y-2">
           <div className="flex items-center justify-between text-[10px] font-mono font-bold tracking-widest text-cyan-400">
@@ -73,9 +66,7 @@ export default function SideWallPortals({
       <div
         onClick={() => navigate("/projects")}
         style={{ transform: "perspective(900px) rotateY(-16deg)" }}
-        className={`${portalBase} right-3 2xl:right-8 origin-right ${
-          isCardHovered ? activeGlowRight : idleStyle
-        } hover:border-pink-400 hover:shadow-[0_0_40px_rgba(236,72,153,0.35)]`}
+        className={`${portalBase} right-3 2xl:right-8 origin-right ${activeGlowRight} hover:border-pink-400 hover:shadow-[0_0_45px_rgba(236,72,153,0.4)] hover:scale-[1.03]`}
       >
         <div className="space-y-2">
           <div className="flex items-center justify-between text-[10px] font-mono font-bold tracking-widest text-pink-400">

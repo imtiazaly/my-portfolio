@@ -7,8 +7,6 @@ import { Canvas } from "@react-three/fiber";
 import { PerspectiveCamera, MeshReflectorMaterial } from "@react-three/drei";
 import { useTheme } from "../../../context/ThemeContext";
 
-const PILLAR_Z_POSITIONS = [0.6, 3.2];
-
 // --- Room Geometry & Architecture ---
 function RoomShell({ isDark }) {
   const wallColor = isDark ? "#28195e" : "#d8d2ee";
@@ -99,39 +97,6 @@ function RoomShell({ isDark }) {
         ]}
         position={[0, -2.49, 0]}
       />
-
-      {/* Side Structural Pillars + Vertical Neon Strips */}
-      {PILLAR_Z_POSITIONS.map((z, idx) => (
-        <group key={idx}>
-          {/* Left Pillar */}
-          <mesh position={[-6.25, 0.5, z]} castShadow receiveShadow>
-            <boxGeometry args={[0.5, 6.2, 0.45]} />
-            <meshStandardMaterial
-              color={pillarColor}
-              roughness={0.5}
-              metalness={0.4}
-            />
-          </mesh>
-          <mesh position={[-5.99, 0.5, z]}>
-            <boxGeometry args={[0.04, 5.6, 0.06]} />
-            <meshBasicMaterial color={idx % 2 === 0 ? neonIndigo : neonCyan} />
-          </mesh>
-
-          {/* Right Pillar */}
-          <mesh position={[6.25, 0.5, z]} castShadow receiveShadow>
-            <boxGeometry args={[0.5, 6.2, 0.45]} />
-            <meshStandardMaterial
-              color={pillarColor}
-              roughness={0.5}
-              metalness={0.4}
-            />
-          </mesh>
-          <mesh position={[5.99, 0.5, z]}>
-            <boxGeometry args={[0.04, 5.6, 0.06]} />
-            <meshBasicMaterial color={idx % 2 === 0 ? neonPink : neonCyan} />
-          </mesh>
-        </group>
-      ))}
 
       {/* Back Wall Baseboard & Top Neon Cove Strips */}
       <mesh position={[0, -2.42, -2.35]}>
