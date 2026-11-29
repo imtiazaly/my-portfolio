@@ -1,4 +1,4 @@
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import ProjectScreens from "./ProjectScreens";
 import projectsData from "../../../data/projects";
 import ControlConsole from "./ControlConsole";
@@ -232,6 +232,44 @@ export default function ProjectsRoom() {
   const [originFilter, setOriginFilter] = useState("all");
   const [platformFilter, setPlatformFilter] = useState("all");
 
+  const [isPaused, setIsPaused] = useState(false);
+
+  // Auto-cycle: all valid platforms of current origin -> then next valid origin
+  useEffect(() => {
+    if (isPaused) return;
+
+    const timer = setTimeout(() => {
+      const validPlatforms = ["all", "web", "mobile"].filter((plat) =>
+        projectsData.some(
+          (p) => matchOrigin(p, originFilter) && matchPlatform(p, plat),
+        ),
+      );
+
+      const currentPlatIdx = validPlatforms.indexOf(platformFilter);
+
+      if (currentPlatIdx !== -1 && currentPlatIdx < validPlatforms.length - 1) {
+        // Move to next platform within same origin
+        setPlatformFilter(validPlatforms[currentPlatIdx + 1]);
+      } else {
+        // Move to next valid origin and reset platform to first valid ("all")
+        const validOrigins = [
+          "all",
+          "company",
+          "internship",
+          "personal",
+        ].filter((orig) => projectsData.some((p) => matchOrigin(p, orig)));
+        const currentOrigIdx = validOrigins.indexOf(originFilter);
+        const nextOrigin =
+          validOrigins[(currentOrigIdx + 1) % validOrigins.length];
+
+        setOriginFilter(nextOrigin);
+        setPlatformFilter("all");
+      }
+    }, 4000);
+
+    return () => clearTimeout(timer);
+  }, [isPaused, originFilter, platformFilter]);
+
   // Helper to match origin
   const matchOrigin = (p, origin) => {
     if (origin === "all") return true;
@@ -279,7 +317,11 @@ export default function ProjectsRoom() {
   }, [originFilter, platformFilter]);
 
   return (
-    <div className="relative w-full min-h-[670px] lg:h-[calc(100vh-190px)] lg:max-h-[660px] overflow-hidden border-y border-indigo-500/20 flex flex-col justify-center py-5">
+    <div
+      onMouseEnter={() => setIsPaused(true)}
+      onMouseLeave={() => setIsPaused(false)}
+      className="relative w-full min-h-[670px] lg:h-[calc(100vh-190px)] lg:max-h-[660px] overflow-hidden border-y border-indigo-500/20 flex flex-col justify-center py-5"
+    >
       <div className="absolute inset-0 z-0">
         <Canvas
           shadows
