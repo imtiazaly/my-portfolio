@@ -345,7 +345,7 @@ const Projects = () => {
   return (
     <section
       id="projects"
-      className="relative w-full overflow-hidden bg-transparent"
+      className="relative w-full overflow-hidden bg-transparent pb-16"
     >
       {/* Section Header */}
       <div className="text-center py-16 px-6">

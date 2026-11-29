@@ -1,27 +1,25 @@
 import { Canvas } from "@react-three/fiber";
-import { Environment, PerspectiveCamera } from "@react-three/drei";
+import { PerspectiveCamera } from "@react-three/drei";
+import { useTheme } from "../../../context/ThemeContext";
 
 // --- Room Geometry ---
-function RoomShell() {
-  const wallMat = {
-    color: "#0a0520",
-    roughness: 0.8,
-    metalness: 0.1,
-  };
-
+function RoomShell({ isDark }) {
   return (
     <group>
       {/* Back Wall */}
       <mesh position={[0, 0, -4]} receiveShadow>
         <planeGeometry args={[20, 10]} />
-        <meshStandardMaterial color="#0d0628" roughness={0.9} />
+        <meshStandardMaterial
+          color={isDark ? "#1a0f3d" : "#c8c0e8"}
+          roughness={0.9}
+        />
       </mesh>
 
       {/* Floor */}
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -2.5, 0]} receiveShadow>
         <planeGeometry args={[20, 12]} />
         <meshStandardMaterial
-          color="#08041a"
+          color={isDark ? "#120a30" : "#d0c8e8"}
           roughness={0.2}
           metalness={0.6}
         />
@@ -30,55 +28,60 @@ function RoomShell() {
       {/* Ceiling */}
       <mesh rotation={[Math.PI / 2, 0, 0]} position={[0, 3.5, 0]}>
         <planeGeometry args={[20, 12]} />
-        <meshStandardMaterial color="#06031a" roughness={1} />
+        <meshStandardMaterial
+          color={isDark ? "#0f0828" : "#dcd8f0"}
+          roughness={1}
+        />
       </mesh>
 
       {/* Left Wall */}
       <mesh rotation={[0, Math.PI / 2, 0]} position={[-6, 0, 0]}>
         <planeGeometry args={[12, 10]} />
-        <meshStandardMaterial {...wallMat} />
+        <meshStandardMaterial
+          color={isDark ? "#160d38" : "#ccc4e4"}
+          roughness={0.8}
+        />
       </mesh>
 
       {/* Right Wall */}
       <mesh rotation={[0, -Math.PI / 2, 0]} position={[6, 0, 0]}>
         <planeGeometry args={[12, 10]} />
-        <meshStandardMaterial {...wallMat} />
+        <meshStandardMaterial
+          color={isDark ? "#160d38" : "#ccc4e4"}
+          roughness={0.8}
+        />
       </mesh>
     </group>
   );
 }
 
 // --- Lighting ---
-function RoomLighting() {
+function RoomLighting({ isDark }) {
   return (
     <>
-      {/* Ambient base light */}
-      <ambientLight intensity={0.15} />
+      <ambientLight intensity={isDark ? 1.5 : 1.2} />
 
-      {/* Ceiling center glow — purple/indigo */}
       <pointLight
         position={[0, 3, -1]}
-        intensity={8}
+        intensity={isDark ? 15 : 5}
         color="#6366f1"
-        distance={10}
+        distance={15}
         decay={2}
       />
 
-      {/* Left accent */}
       <pointLight
         position={[-4, 1, -2]}
-        intensity={4}
+        intensity={isDark ? 10 : 3}
         color="#a855f7"
-        distance={8}
+        distance={12}
         decay={2}
       />
 
-      {/* Right accent */}
       <pointLight
         position={[4, 1, -2]}
-        intensity={4}
+        intensity={isDark ? 10 : 3}
         color="#ec4899"
-        distance={8}
+        distance={12}
         decay={2}
       />
     </>
@@ -87,12 +90,19 @@ function RoomLighting() {
 
 // --- Main Export ---
 export default function ProjectsRoom() {
+  const { theme } = useTheme();
+  const isDark = theme === "dark";
+
   return (
     <div className="w-full h-[600px] rounded-[32px] overflow-hidden border border-indigo-500/20">
-      <Canvas shadows>
+      <Canvas
+        shadows
+        gl={{ alpha: false }}
+        style={{ background: isDark ? "#080418" : "#e8e4f5" }}
+      >
         <PerspectiveCamera makeDefault position={[0, 0.5, 5]} fov={65} />
-        <RoomLighting />
-        <RoomShell />
+        <RoomLighting isDark={isDark} />
+        <RoomShell isDark={isDark} />
       </Canvas>
     </div>
   );
