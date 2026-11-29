@@ -1,3 +1,6 @@
+import { useState, useMemo } from "react";
+import projectsData from "../../../data/projects";
+import ControlConsole from "./ControlConsole";
 import { Canvas } from "@react-three/fiber";
 import { PerspectiveCamera, MeshReflectorMaterial } from "@react-three/drei";
 import { useTheme } from "../../../context/ThemeContext";
@@ -225,6 +228,55 @@ export default function ProjectsRoom() {
   const isDark = theme === "dark";
   const bgColor = isDark ? "#070316" : "#e8e4f5";
 
+  const [originFilter, setOriginFilter] = useState("all");
+  const [platformFilter, setPlatformFilter] = useState("all");
+
+  // Helper to match origin
+  const matchOrigin = (p, origin) => {
+    if (origin === "all") return true;
+    if (origin === "company") return p.type === "company";
+    if (origin === "internship") return p.type === "internship";
+    return p.type === "web" || p.type === "mobile"; // personal
+  };
+
+  // Helper to match platform
+  const matchPlatform = (p, platform) => {
+    const isMobile = p.type === "mobile" || p.category === "Mobile App";
+    if (platform === "all") return true;
+    if (platform === "mobile") return isMobile;
+    return !isMobile; // web / desktop / backend
+  };
+
+  // Origin counts (filtered by active platform)
+  const originCounts = useMemo(() => {
+    const base = projectsData.filter((p) => matchPlatform(p, platformFilter));
+    return {
+      all: base.length,
+      company: base.filter((p) => matchOrigin(p, "company")).length,
+      internship: base.filter((p) => matchOrigin(p, "internship")).length,
+      personal: base.filter((p) => matchOrigin(p, "personal")).length,
+    };
+  }, [platformFilter]);
+
+  // Platform counts (filtered by active origin)
+  const platformCounts = useMemo(() => {
+    const base = projectsData.filter((p) => matchOrigin(p, originFilter));
+    return {
+      all: base.length,
+      web: base.filter((p) => matchPlatform(p, "web")).length,
+      mobile: base.filter((p) => matchPlatform(p, "mobile")).length,
+    };
+  }, [originFilter]);
+
+  // Final top 3 projects for Phase 3 screens
+  const featuredProjects = useMemo(() => {
+    return projectsData
+      .filter(
+        (p) => matchOrigin(p, originFilter) && matchPlatform(p, platformFilter),
+      )
+      .slice(0, 3);
+  }, [originFilter, platformFilter]);
+
   return (
     <div className="w-full h-[620px] md:h-[680px] overflow-hidden border-y border-indigo-500/20">
       <Canvas
@@ -237,6 +289,16 @@ export default function ProjectsRoom() {
         <PerspectiveCamera makeDefault position={[0, 0.2, 5.2]} fov={60} />
         <RoomLighting isDark={isDark} />
         <RoomShell isDark={isDark} />
+        <ControlConsole
+          isDark={isDark}
+          originFilter={originFilter}
+          setOriginFilter={setOriginFilter}
+          platformFilter={platformFilter}
+          setPlatformFilter={setPlatformFilter}
+          originCounts={originCounts}
+          platformCounts={platformCounts}
+          totalCount={projectsData.length}
+        />
       </Canvas>
     </div>
   );
