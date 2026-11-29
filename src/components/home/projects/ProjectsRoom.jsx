@@ -172,7 +172,7 @@ function RoomShell({ isDark }) {
 }
 
 // --- Lighting ---
-function RoomLighting({ isDark }) {
+function RoomLighting({ isDark, accentColor }) {
   return (
     <>
       <ambientLight intensity={isDark ? 1.8 : 1.3} />
@@ -188,7 +188,7 @@ function RoomLighting({ isDark }) {
       <pointLight
         position={[0, 3.1, -1]}
         intensity={isDark ? 45 : 6}
-        color="#6366f1"
+        color={accentColor}
         distance={20}
         decay={1.5}
       />
@@ -233,6 +233,10 @@ export default function ProjectsRoom() {
   const [platformFilter, setPlatformFilter] = useState("all");
 
   const [isPaused, setIsPaused] = useState(false);
+
+  const [hoveredSlot, setHoveredSlot] = useState(null);
+  const activeLightColor =
+    hoveredSlot === 0 ? "#22d3ee" : hoveredSlot === 2 ? "#ec4899" : "#6366f1";
 
   // Auto-cycle: all valid platforms of current origin -> then next valid origin
   useEffect(() => {
@@ -331,7 +335,7 @@ export default function ProjectsRoom() {
         >
           <fog attach="fog" args={[bgColor, 11, 22]} />
           <PerspectiveCamera makeDefault position={[0, 0.2, 5.2]} fov={60} />
-          <RoomLighting isDark={isDark} />
+          <RoomLighting isDark={isDark} accentColor={activeLightColor} />
           <RoomShell isDark={isDark} />
         </Canvas>
       </div>
@@ -341,6 +345,7 @@ export default function ProjectsRoom() {
           projects={featuredProjects}
           isDark={isDark}
           filterKey={`${originFilter}-${platformFilter}`}
+          onHoverSlot={setHoveredSlot}
         />
         <ControlConsole
           isDark={isDark}
