@@ -1,0 +1,46 @@
+[
+  {
+    "id": "bsse",
+    "degree": "Bachelor of Science in Software Engineering (BSSE)",
+    "institution": "Virtual University of Pakistan",
+    "period": "Jan 2026 — Present",
+    "badge": "Undergraduate (In Progress)",
+    "description": "Pursuing formal software engineering education focusing on advanced data structures, software architecture, operating systems, and engineering lifecycle to complement active full-stack industry experience.",
+    "tags": [
+      "Currently 2nd Semester",
+      "Software Engineering",
+      "Virtual University"
+    ]
+  },
+  {
+    "id": "m-alamiya",
+    "degree": "M.A. in Islamic Studies & Arabic (Shahadat-ul-Alamiya)",
+    "institution": "Jamia Urwat-ul-Wusqa, Lahore",
+    "period": "2021 — 2025",
+    "badge": "HEC 16-Yr Master's Equivalent",
+    "description": "Graduated with 16-year HEC-equivalent Master's credential. Specialization in classical deductive logic (Mantiq), philosophical frameworks, and advanced Arabic linguistic research.",
+    "tags": [
+      "HEC 16-Yr Master's Equivalent",
+      "Jamia Urwat-ul-Wusqa",
+      "Classical Logic & Philosophy"
+    ]
+  },
+  {
+    "id": "hssc",
+    "degree": "Higher Secondary School Certificate (HSSC)",
+    "institution": "Board of Intermediate & Secondary Education (BISE), Lahore",
+    "period": "2019 — 2021",
+    "badge": "Grade A+ (94.2%)",
+    "description": "Completed higher secondary education with top-tier distinction across all seven core subjects, demonstrating strong linguistic and analytical discipline.",
+    "tags": ["Grade A+", "1036 / 1100 (94.2%)", "BISE Lahore"]
+  },
+  {
+    "id": "ssc",
+    "degree": "Secondary School Certificate (SSC - Science)",
+    "institution": "Siraat High School / BISE Gujranwala",
+    "period": "2017 — 2019",
+    "badge": "Grade A (77.1%)",
+    "description": "Foundational studies in pure sciences with rigorous coursework in Mathematics, Physics, Chemistry, and Biology.",
+    "tags": ["Grade A", "848 / 1100 (77.1%)", "Science Group"]
+  }
+]

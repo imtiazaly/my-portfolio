@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "id": 1,
     "title": "MediConnect — AI-Powered Clinical Management Platform",
@@ -270,8 +270,251 @@
     "order": 7
   },
   {
+    "description": "Next-generation enterprise operations, client CRM, project delivery tracker, and internship academy portal engineered with Laravel 13, Inertia.js v3, Vue 3, and integrated Google Gemini AI.",
+    "type": "internship",
+    "slug": "webera-nexus",
+    "image": "/images/projects/internships/webera/webera-nexus.png",
+    "order": 8,
+    "live": "",
+    "stack": [
+      "Laravel 13",
+      "Vue.js 3",
+      "Inertia.js v3",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Google Gemini AI",
+      "MySQL"
+    ],
+    "title": "WebEra Nexus™ — Enterprise Operations, CRM & Academy Management System",
+    "company": "WebEra Solutions PK",
+    "github": "https://github.com/imtiazaly/WebEra-Nexus",
+    "category": "Full Stack",
     "id": 8,
-    "title": "✨ Propelio — AI-Powered Client Proposal & Invoice Generator",
+    "features": [
+      "Unified Enterprise Operations CRM combining client management, billing summaries, and project delivery pipelines",
+      "Internship Academy portal automating intern application tracking, task reviews, and credential certifications",
+      "Integrated Google Gemini AI copilot delivering automated proposal drafts, code reviews, and client summaries",
+      "Modern Single Page Architecture utilizing Laravel 13, Inertia.js v3, and Vue 3 Composition API",
+      "Role-based security guards protecting multi-tiered executive, project manager, and intern access scopes"
+    ],
+    "images": ["/images/projects/internships/webera/webera-nexus.png"]
+  },
+  {
+    "description": "An enterprise multi-tenant project management and agile team collaboration SaaS with slug-based workspace routing, strict database ownership invariants, and full-duplex WebSockets.",
+    "type": "internship",
+    "slug": "codealpha-mansooba",
+    "image": "/images/projects/internships/codealpha/mansooba.PNG",
+    "order": 9,
+    "live": "",
+    "stack": [
+      "React 18",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Socket.io",
+      "Tailwind CSS"
+    ],
+    "title": "Mansooba (منصوبہ) — Enterprise Multi-Tenant Project Management Platform",
+    "company": "CodeAlpha",
+    "github": "https://github.com/imtiazaly/CodeAlpha_Mansooba",
+    "category": "Full Stack",
+    "id": 9,
+    "features": [
+      "Multi-tenant workspace isolation with custom slug routing and dynamic active workspace switching",
+      "Full-duplex real-time synchronization utilizing Socket.io eliminating manual page reloads across team members",
+      "Database-level ownership invariants safeguarding workspace creators from unauthorized demotions or expulsions",
+      "Interactive two-way member invitations with actionable banners to accept or decline workspace joins",
+      "Agile Kanban project boards, milestone sprints, task assignment filters, and real-time activity audit trails"
+    ],
+    "images": ["/images/projects/internships/codealpha/mansooba.PNG"]
+  },
+  {
+    "description": "A distributed, high-concurrency real-time communication server powered by Socket.IO and Redis with horizontal multi-instance scaling, Redis Streams persistence, and presence tracking.",
+    "type": "internship",
+    "slug": "progree-pulsehub",
+    "image": "/images/projects/internships/progree/pulsehub.png",
+    "order": 10,
+    "live": "",
+    "stack": [
+      "TypeScript",
+      "Node.js",
+      "Socket.IO",
+      "Redis",
+      "Redis Streams",
+      "Docker Compose",
+      "JWT"
+    ],
+    "title": "PulseHub — Distributed Real-Time Messaging \u0026 Telemetry Backend",
+    "company": "Progree",
+    "github": "https://github.com/imtiazaly/Progree_PulseHub-realtime-server",
+    "category": "Backend",
+    "id": 10,
+    "features": [
+      "Horizontal multi-instance synchronization utilizing Socket.IO Redis Adapter across distributed worker nodes",
+      "JWT-authenticated WebSocket handshakes with channel-level message isolation and security guards",
+      "Persistent message logging and audit replay powered by Redis Streams",
+      "High-speed active user presence tracking and status broadcasting via Redis Sets",
+      "Connection-level rate limiting preventing WebSocket flood attacks and server exhaustion"
+    ],
+    "images": ["/images/projects/internships/progree/pulsehub.png"]
+  },
+  {
+    "description": "A scalable, production-grade RESTful API routing engine with defensive Zod validation pipelines, stateless JWT auth, RBAC, and transactional soft-deletion mechanics over ACID PostgreSQL.",
+    "type": "internship",
+    "slug": "progree-secure-api-engine",
+    "image": "/images/projects/internships/progree/api-engine.png",
+    "order": 11,
+    "live": "",
+    "stack": [
+      "TypeScript",
+      "Node.js",
+      "Express.js 5",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Zod",
+      "JWT",
+      "Bcrypt"
+    ],
+    "title": "Secure RESTful CRUD API Engine with Relational Database",
+    "company": "Progree",
+    "github": "https://github.com/imtiazaly/Progree_secure_rest_api_engine",
+    "category": "Backend",
+    "id": 11,
+    "features": [
+      "Full CRUD resource lifecycle management for Users, Projects, Tasks, and Comments",
+      "Defensive runtime request validation intercepting body, query, and params using Zod v4 schemas",
+      "Stateless JWT authentication paired with fine-grained Role-Based Access Control (RBAC) middleware",
+      "Transactional soft-deletion mechanics for projects \u0026 tasks to ensure audit-safe data retention",
+      "Normalized and indexed relational PostgreSQL schema orchestrated through Prisma ORM migrations"
+    ],
+    "images": ["/images/projects/internships/progree/api-engine.png"]
+  },
+  {
+    "description": "A full-featured, production-grade multi-vendor e-commerce platform built with Next.js 16 and Tailwind CSS v4, featuring vendor storefronts, dynamic product catalog, interactive cart drawer, and responsive UX.",
+    "type": "internship",
+    "slug": "marketnest",
+    "image": "/images/projects/internships/webera/marketnest.PNG",
+    "order": 12,
+    "live": "https://imtiazaly.github.io/MarketNest-Multi-Vendor-Marketplace/",
+    "stack": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Framer Motion",
+      "Lucide Icons"
+    ],
+    "title": "MarketNest — Curated Multi-Vendor Marketplace Platform",
+    "company": "WebEra Solutions PK",
+    "github": "https://github.com/imtiazaly/MarketNest-Multi-Vendor-Marketplace",
+    "category": "Full Stack",
+    "id": 12,
+    "features": [
+      "Vendor storefront system showcasing vendor-specific profiles, ratings, and isolated inventory catalogs",
+      "Real-time product filtering, category navigation, and fuzzy search across multi-vendor inventories",
+      "Interactive slide-over cart drawer with live subtotal calculation, free shipping milestones, and discount codes",
+      "High-performance responsive UI engineered with Next.js 16 App Router and Tailwind CSS v4",
+      "Smooth page transitions and micro-interactions powered by Framer Motion"
+    ],
+    "images": ["/images/projects/internships/webera/marketnest.PNG"]
+  },
+  {
+    "description": "A production-ready full-stack e-commerce web platform engineered with MongoDB ACID Transactions, JWT authentication, granular inventory tracking, and dynamic order state lifecycles.",
+    "type": "internship",
+    "slug": "codealpha-dukaan",
+    "image": "/images/projects/internships/codealpha/dukaan.PNG",
+    "order": 13,
+    "live": "",
+    "stack": [
+      "Vue.js 3.5",
+      "Vite",
+      "Tailwind CSS v4",
+      "Node.js",
+      "Express.js 5",
+      "MongoDB",
+      "Mongoose",
+      "JWT"
+    ],
+    "title": "Dukaan — Modern Full-Stack E-Commerce Store",
+    "company": "CodeAlpha",
+    "github": "https://github.com/imtiazaly/CodeAlpha_Dukaan",
+    "category": "Full Stack",
+    "id": 13,
+    "features": [
+      "Dynamic live product catalog with instant search, multi-criteria sorting, and category filters",
+      "Slide-over cart drawer with real-time stock availability validation and live subtotal computations",
+      "2-step checkout flow with Cash on Delivery and simulated card payments using MongoDB ACID transactions",
+      "Visual order lifecycle tracker (Pending → Processing → Shipped → Delivered) with automatic inventory rollback on cancellation",
+      "Stateless JWT authentication with secure HTTP-only cookies and bcrypt password hashing"
+    ],
+    "images": ["/images/projects/internships/codealpha/dukaan.PNG"]
+  },
+  {
+    "description": "A modern social networking platform engineered for community engagement, creator spotlighting, rich media post composition, and infinite-scrolling feeds.",
+    "type": "internship",
+    "slug": "codealpha-miloo",
+    "image": "/images/projects/internships/codealpha/miloo.PNG",
+    "order": 14,
+    "live": "",
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Vite",
+      "Express.js 5",
+      "MySQL",
+      "Sequelize ORM",
+      "JWT"
+    ],
+    "title": "Miloo — High-Performance Social Networking Platform",
+    "company": "CodeAlpha",
+    "github": "https://github.com/imtiazaly/CodeAlpha_Miloo",
+    "category": "Full Stack",
+    "id": 14,
+    "features": [
+      "Infinite-scrolling stream powered by modern IntersectionObserver API for seamless feed consumption",
+      "Rich post composer supporting text and media uploads, hashtag chips, and live local bookmark synchronization",
+      "Debounced real-time user search with search history retention and discovered accounts modal",
+      "Interactive engagement engine with live like counters, full comment thread CRUD, and modal dialogues",
+      "Creator profile hubs displaying statistics, branding banners, avatar uploads, and follower/following lists"
+    ],
+    "images": ["/images/projects/internships/codealpha/miloo.PNG"]
+  },
+  {
+    "description": "A hyper-realistic, interactive 3D Solar System Explorer featuring procedural orbital physics, focal target camera fly-to, time control multipliers, and an integrated AstroAI copilot powered by Cloudflare Workers AI.",
+    "type": "internship",
+    "slug": "astrovia",
+    "image": "/images/projects/internships/webera/astrovia.PNG",
+    "order": 15,
+    "live": "https://imtiazaly.github.io/Astrovia-3D-Solar-System-Explorer/",
+    "stack": [
+      "React 19",
+      "Three.js",
+      "React Three Fiber",
+      "TypeScript",
+      "Tailwind CSS",
+      "Cloudflare Workers AI",
+      "Vite"
+    ],
+    "title": "Astrovia — 3D Solar System Explorer \u0026 AI Astrophysics Copilot",
+    "company": "WebEra Solutions PK",
+    "github": "https://github.com/imtiazaly/Astrovia-3D-Solar-System-Explorer",
+    "category": "Frontend",
+    "id": 15,
+    "features": [
+      "Procedural orbits, planetary rotations, asteroid belts, and Sun point lighting using Three.js \u0026 React Three Fiber",
+      "Dynamic camera fly-to transitions and focal target tracking for celestial inspections",
+      "Time manipulation engine supporting reverse, pause, play, and speed multipliers (0.25x to 10x)",
+      "AstroAI Copilot powered by Cloudflare Workers AI (Llama-3.2-3B-Instruct) with RAG astronomical facts",
+      "Interactive celestial telemetry and data cards with orbital stats and atmospheric composition"
+    ],
+    "images": ["/images/projects/internships/webera/astrovia.PNG"]
+  },
+  {
+    "id": 16,
+    "title": "âœ¨ Propelio â€” AI-Powered Client Proposal \u0026 Invoice Generator",
     "slug": "propelio",
     "category": "Full Stack",
     "stack": [
@@ -312,12 +555,12 @@
       "/images/projects/web/propelio/propelio14.png",
       "/images/projects/web/propelio/propelio15.png"
     ],
-    "order": 8,
+    "order": 16,
     "type": "web"
   },
   {
-    "id": 9,
-    "title": "CampaignOS — Smart Campaign Management System",
+    "id": 17,
+    "title": "CampaignOS â€” Smart Campaign Management System",
     "slug": "campaign-os",
     "category": "Full Stack",
     "stack": [
@@ -332,10 +575,10 @@
     ],
     "description": "A comprehensive, AI-integrated campaign management dashboard designed for advertising agencies, featuring real-time campaign performance analytics, AI-assisted creative brief generation, and instant WebSocket alerts.",
     "features": [
-      "Real-Time WebSocket Notifications & Live Alert Feed",
+      "Real-Time WebSocket Notifications \u0026 Live Alert Feed",
       "AI Creative Brief Generator with SSE Streaming",
       "Robust Express REST API with JWT Authentication and Rate Limiting",
-      "Relational Database Schema (PostgreSQL) with UUID & JSONB Integration",
+      "Relational Database Schema (PostgreSQL) with UUID \u0026 JSONB Integration",
       "Multi-Service Docker Containerization",
       "Dynamic Analytics Dashboard with Recharts Visualizations",
       "High-Fidelity Animations via Framer Motion"
@@ -343,15 +586,13 @@
     "live": "",
     "github": "https://github.com/imtiazaly/CampaignOS-Smart-Campaign-Management-System",
     "image": "/images/projects/web/campaign-os/campaignOs.JPG",
-    "images": [
-      "/images/projects/web/campaign-os/campaignOs.JPG"
-    ],
-    "order": 9,
+    "images": ["/images/projects/web/campaign-os/campaignOs.JPG"],
+    "order": 17,
     "type": "web"
   },
   {
-    "id": 10,
-    "title": "FileFusion — Multi-Cloud Storage Platform",
+    "id": 18,
+    "title": "FileFusion â€” Multi-Cloud Storage Platform",
     "slug": "file-fusion",
     "category": "Full Stack",
     "stack": [
@@ -374,15 +615,13 @@
     "live": "",
     "github": "https://github.com/imtiazaly/FileFusion-Multi-Cloud-Storage-App",
     "image": "/images/projects/web/file-fusion/FileFusion.png",
-    "images": [
-      "/images/projects/web/file-fusion/FileFusion.png"
-    ],
-    "order": 10,
+    "images": ["/images/projects/web/file-fusion/FileFusion.png"],
+    "order": 18,
     "type": "web"
   },
   {
-    "id": 11,
-    "title": "شعبہ نظم — Shoba Nazam v2",
+    "id": 19,
+    "title": "Ø´Ø¹Ø¨Û Ù†Ø¸Ù… â€” Shoba Nazam v2",
     "slug": "shoba-nazam-v2",
     "category": "Full Stack",
     "stack": [
@@ -397,21 +636,19 @@
       "Urdu RTL-First Interface using Noto Nastaliq Urdu Typography",
       "Spatie Role-Based Access Control (RBAC) (Admin, Nazim, Viewer)",
       "Interactive Dashboard tracking Incident Metrics",
-      "Detailed Discipline Action Logger & Incident Tracking",
+      "Detailed Discipline Action Logger \u0026 Incident Tracking",
       "Audit Logging for administrative actions"
     ],
     "live": "",
     "github": "https://github.com/imtiazaly/Shoba-Nazam-v2",
     "image": "/images/projects/web/shoba-nazam-v2/Shoba Nazam.png",
-    "images": [
-      "/images/projects/web/shoba-nazam-v2/Shoba Nazam.png"
-    ],
-    "order": 11,
+    "images": ["/images/projects/web/shoba-nazam-v2/Shoba Nazam.png"],
+    "order": 19,
     "type": "web"
   },
   {
-    "id": 12,
-    "title": "🗄️ LaraVue Portal",
+    "id": 20,
+    "title": "ðŸ—„ï¸ LaraVue Portal",
     "slug": "laravue-portal",
     "category": "Full Stack",
     "stack": [
@@ -431,28 +668,21 @@
     "live": "",
     "github": "https://github.com/imtiazaly/LaraVue-Portal",
     "image": "/images/projects/web/laravue-portal/LaraVue Portal.png",
-    "images": [
-      "/images/projects/web/laravue-portal/LaraVue Portal.png"
-    ],
-    "order": 12,
+    "images": ["/images/projects/web/laravue-portal/LaraVue Portal.png"],
+    "order": 20,
     "type": "web"
   },
   {
-    "id": 13,
-    "title": "🛍️ AuraCart E-Commerce",
+    "id": 21,
+    "title": "ðŸ›ï¸ AuraCart E-Commerce",
     "slug": "auracart",
     "category": "Frontend",
-    "stack": [
-      "ReactJS",
-      "Redux Toolkit",
-      "Vite",
-      "Tailwind CSS"
-    ],
+    "stack": ["ReactJS", "Redux Toolkit", "Vite", "Tailwind CSS"],
     "description": "A premium, luxury e-commerce web application featuring real-time search, dynamic category routing, and comprehensive cart operations.",
     "features": [
-      "Luxury Monochrome & Gold Aesthetic UI",
-      "Dynamic Category & Search Filters synchronized with URL parameters",
-      "Redux Toolkit Global State Management (Bag & Items)",
+      "Luxury Monochrome \u0026 Gold Aesthetic UI",
+      "Dynamic Category \u0026 Search Filters synchronized with URL parameters",
+      "Redux Toolkit Global State Management (Bag \u0026 Items)",
       "Resilient Data Fetching with Local Fallbacks",
       "Complete Cart calculations (taxes, discounts, delivery fees)",
       "Responsive Layout design (mobile to widescreen desktop)"
@@ -466,12 +696,12 @@
       "/images/projects/web/auracart/aura-cart2.png",
       "/images/projects/web/auracart/aura-cart3.png"
     ],
-    "order": 13,
+    "order": 21,
     "type": "web"
   },
   {
-    "id": 14,
-    "title": "💻 Computer Performance Tracker",
+    "id": 22,
+    "title": "ðŸ’» Computer Performance Tracker",
     "slug": "computer-performance-tracker",
     "category": "Desktop App",
     "stack": [
@@ -495,20 +725,15 @@
     "images": [
       "/images/projects/web/computer-performance-tracker/Computer Performance Tracker.png"
     ],
-    "order": 14,
+    "order": 22,
     "type": "web"
   },
   {
-    "id": 15,
-    "title": "🌐 Connectify Social Feed",
+    "id": 23,
+    "title": "ðŸŒ Connectify Social Feed",
     "slug": "connectify",
     "category": "Frontend",
-    "stack": [
-      "React.js",
-      "Bootstrap 5",
-      "Context API",
-      "Vite"
-    ],
+    "stack": ["React.js", "Bootstrap 5", "Context API", "Vite"],
     "description": "A responsive social media feed application built to demonstrate React design patterns, authentication simulation, and error boundaries.",
     "features": [
       "Dynamic Theming Toggle (Light/Dark mode)",
@@ -527,20 +752,15 @@
       "/images/projects/web/connectify/Connectify3.png",
       "/images/projects/web/connectify/Connectify4.png"
     ],
-    "order": 15,
+    "order": 23,
     "type": "web"
   },
   {
-    "id": 16,
-    "title": "🎓 Learn Vue.js Practice App",
+    "id": 24,
+    "title": "ðŸŽ“ Learn Vue.js Practice App",
     "slug": "learn-vue-js-practice-app",
     "category": "Full Stack",
-    "stack": [
-      "Laravel 12",
-      "Vue 3",
-      "Bootstrap 5",
-      "MySQL"
-    ],
+    "stack": ["Laravel 12", "Vue 3", "Bootstrap 5", "MySQL"],
     "description": "A full-stack practice sandbox designed to experiment with Composition API, REST CRUD endpoints, and asynchronous file uploads.",
     "features": [
       "Composition API Playgrounds for state and reactive variables",
@@ -555,24 +775,19 @@
     "images": [
       "/images/projects/web/learn-vue-js-practice-app/Learn-Vue-Js-Practice-App.JPG"
     ],
-    "order": 16,
+    "order": 24,
     "type": "web"
   },
   {
-    "id": 17,
-    "title": "Spotify Web Player Clone 🎵",
+    "id": 25,
+    "title": "Spotify Web Player Clone ðŸŽµ",
     "slug": "spotify-web-player-clone",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "Montserrat Font",
-      "FontAwesome"
-    ],
+    "stack": ["HTML5", "CSS3", "Montserrat Font", "FontAwesome"],
     "description": "A pixel-perfect design recreation of the Spotify Web Player layout, built to demonstrate CSS Flexbox mastery and structured semantic HTML.",
     "features": [
       "Authentic Dark Mode Aesthetics resembling the official player",
-      "Responsive Sticky Sidebar & Bottom Playback Controls",
+      "Responsive Sticky Sidebar \u0026 Bottom Playback Controls",
       "Dynamic Grid Layouts for albums, charts, and playlists",
       "Custom Media Playback Progress Bar design"
     ],
@@ -582,25 +797,19 @@
     "images": [
       "/images/projects/web/spotify-web-player-clone/Spotify-Clone.png"
     ],
-    "order": 17,
+    "order": 25,
     "type": "web"
   },
   {
-    "id": 18,
-    "title": "ApexCrypt OS 🌌",
+    "id": 26,
+    "title": "ApexCrypt OS ðŸŒŒ",
     "slug": "apex-crypt-os",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "Binance WebSockets",
-      "Chart.js"
-    ],
+    "stack": ["HTML5", "CSS3", "JavaScript", "Binance WebSockets", "Chart.js"],
     "description": "A real-time cryptocurrency trading terminal utilizing live WebSocket streams, technical analysis charts, and an automated portfolio ledger simulator.",
     "features": [
       "Live Binance WebSocket data streams",
-      "Dynamic Price Charts & Technical Indicators powered by Chart.js",
+      "Dynamic Price Charts \u0026 Technical Indicators powered by Chart.js",
       "Sleek Cyber-Noir UI with customizable layouts",
       "Whale Alert Feed processing transaction telemetry",
       "Simulated Technical Analysis AI Assistant"
@@ -608,27 +817,20 @@
     "live": "https://imtiazaly.github.io/ApexCrypt-OS/",
     "github": "https://github.com/imtiazaly/ApexCrypt-OS",
     "image": "/images/projects/web/apex-crypt-os/ApexCrypt OS.png",
-    "images": [
-      "/images/projects/web/apex-crypt-os/ApexCrypt OS.png"
-    ],
-    "order": 18,
+    "images": ["/images/projects/web/apex-crypt-os/ApexCrypt OS.png"],
+    "order": 26,
     "type": "web"
   },
   {
-    "id": 19,
-    "title": "My Portfolio Website 🌐",
+    "id": 27,
+    "title": "My Portfolio Website ðŸŒ",
     "slug": "my-portfolio-website",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "Bootstrap 5",
-      "JavaScript",
-      "CSS3"
-    ],
+    "stack": ["HTML5", "Bootstrap 5", "JavaScript", "CSS3"],
     "description": "A responsive personal developer portfolio featuring smooth navigation, a dynamic project gallery, and local-storage task tracking.",
     "features": [
       "Single-Page Smooth Scrolling Navigation",
-      "LocalStorage Task Planner & Operations Board",
+      "LocalStorage Task Planner \u0026 Operations Board",
       "Validated Client-Side Contact Form",
       "Bento Grid-style Skills Showcase Layout",
       "Responsive project filter gallery"
@@ -642,20 +844,15 @@
       "/images/projects/web/my-portfolio-website/My Portfolio Website2.png",
       "/images/projects/web/my-portfolio-website/My Portfolio Website3.png"
     ],
-    "order": 19,
+    "order": 27,
     "type": "web"
   },
   {
-    "id": 20,
-    "title": "Personal Developer Portfolio 🚀",
+    "id": 28,
+    "title": "Personal Developer Portfolio ðŸš€",
     "slug": "personal-developer-portfolio",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "Scroll-Triggered Animations"
-    ],
+    "stack": ["HTML5", "CSS3", "JavaScript", "Scroll-Triggered Animations"],
     "description": "An animated portfolio website with a cyber-noir theme, highlighting personal achievements, skills grid, and visual career timelines.",
     "features": [
       "Cyber-Noir Dark Theme Aesthetics",
@@ -670,25 +867,20 @@
     "images": [
       "/images/projects/web/personal-developer-portfolio/Portfolio-Website.png"
     ],
-    "order": 20,
+    "order": 28,
     "type": "web"
   },
   {
-    "id": 21,
-    "title": "DevPortfolio Ranker 🚀",
+    "id": 29,
+    "title": "DevPortfolio Ranker ðŸš€",
     "slug": "dev-portfolio-ranker",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "HTML5 Drag-and-Drop API"
-    ],
+    "stack": ["HTML5", "CSS3", "JavaScript", "HTML5 Drag-and-Drop API"],
     "description": "An interactive project organizer utility that allows developers to rank, sort, and organize portfolio items dynamically.",
     "features": [
       "Stateful HTML5 Drag-and-Drop Column Boards",
       "Automatic Markdown List Exporter for GitHub readmes",
-      "Dynamic Category & Stack Filtering system",
+      "Dynamic Category \u0026 Stack Filtering system",
       "LocalStorage Workspace Retention across page loads",
       "Animated card placements and hover targets"
     ],
@@ -698,20 +890,15 @@
     "images": [
       "/images/projects/web/dev-portfolio-ranker/DevPortfolio-Ranker.png"
     ],
-    "order": 21,
+    "order": 29,
     "type": "web"
   },
   {
-    "id": 22,
-    "title": "📚 Quiz-Mind: AI Study Hub",
+    "id": 30,
+    "title": "ðŸ“š Quiz-Mind: AI Study Hub",
     "slug": "quiz-mind",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "NLP Parser Engine"
-    ],
+    "stack": ["HTML5", "CSS3", "JavaScript", "NLP Parser Engine"],
     "description": "A gamified note-to-quiz parser app that extracts definitions from notes and builds interactive quizzes with telemetry.",
     "features": [
       "Intelligent Note-to-Quiz NLP Parsing",
@@ -722,25 +909,17 @@
     ],
     "live": "https://imtiazaly.github.io/QuizMind-Study-Hub/",
     "github": "https://github.com/imtiazaly/QuizMind-Study-Hub",
-    "image": "/images/projects/web/quiz-mind/Quiz‑Mind.png",
-    "images": [
-      "/images/projects/web/quiz-mind/Quiz‑Mind.png"
-    ],
-    "order": 22,
+    "image": "/images/projects/web/quiz-mind/Quizâ€‘Mind.png",
+    "images": ["/images/projects/web/quiz-mind/Quizâ€‘Mind.png"],
+    "order": 30,
     "type": "web"
   },
   {
-    "id": 23,
-    "title": "🎙️ SpeakFlow Teleprompter",
+    "id": 31,
+    "title": "ðŸŽ™ï¸ SpeakFlow Teleprompter",
     "slug": "speakflow",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "Web Speech API",
-      "Web Audio API"
-    ],
+    "stack": ["HTML5", "CSS3", "JavaScript", "Web Speech API", "Web Audio API"],
     "description": "A distraction-free speech reader, teleprompter, and pronunciation evaluator utilizing native browser audio capabilities.",
     "features": [
       "Auto-Scrolling Teleprompter Mode tracking read pacing",
@@ -752,53 +931,38 @@
     "live": "https://imtiazaly.github.io/SpeakFlow-Speech-Studio/",
     "github": "https://github.com/imtiazaly/SpeakFlow-Speech-Studio",
     "image": "/images/projects/web/speakflow/SpeakFlow.png",
-    "images": [
-      "/images/projects/web/speakflow/SpeakFlow.png"
-    ],
-    "order": 23,
+    "images": ["/images/projects/web/speakflow/SpeakFlow.png"],
+    "order": 31,
     "type": "web"
   },
   {
-    "id": 24,
-    "title": "Lumina: Developer's Image Workspace",
+    "id": 32,
+    "title": "Lumina: Developer\u0027s Image Workspace",
     "slug": "lumina-image-workspace",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "Unsplash API"
-    ],
+    "stack": ["HTML5", "CSS3", "JavaScript", "Unsplash API"],
     "description": "A smart asset utility linking photo searches to front-end development outputs with canvas-based palette harvesting and WCAG verification.",
     "features": [
       "Canvas-Based Palette Harvester using K-means color logic",
       "WCAG 2.1 Contrast Accessibility Evaluator (AA/AAA ratios)",
       "Brand-Harmonizer Duotone Filters using SVG color matrices",
-      "Responsive CSS & HTML Srcset Code Generator",
+      "Responsive CSS \u0026 HTML Srcset Code Generator",
       "Inline base64 blur placeholder generator",
       "Social media banner canvas layout and export tool"
     ],
     "live": "https://imtiazaly.github.io/Lumina-Developers-Smart-Image-Workspace-and-Live-Asset-Studio/",
     "github": "https://github.com/imtiazaly/Lumina-Developers-Smart-Image-Workspace-and-Live-Asset-Studio",
     "image": "/images/projects/web/lumina-image-workspace/Lumina.JPG",
-    "images": [
-      "/images/projects/web/lumina-image-workspace/Lumina.JPG"
-    ],
-    "order": 24,
+    "images": ["/images/projects/web/lumina-image-workspace/Lumina.JPG"],
+    "order": 32,
     "type": "web"
   },
   {
-    "id": 25,
-    "title": "⚡ FLUX Currency Intelligence",
+    "id": 33,
+    "title": "âš¡ FLUX Currency Intelligence",
     "slug": "flux-currency",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "Chart.js",
-      "Currency API"
-    ],
+    "stack": ["HTML5", "CSS3", "JavaScript", "Chart.js", "Currency API"],
     "description": "A currency intelligence dashboard built with dynamic Chart.js trends, market watch alerts, and live currency rates.",
     "features": [
       "Institutional Exchange Converter using live APIs",
@@ -809,23 +973,16 @@
     "live": "https://imtiazaly.github.io/FLUX-currency-converter/",
     "github": "https://github.com/imtiazaly/FLUX-currency-converter",
     "image": "/images/projects/web/flux-currency/FLUX.png",
-    "images": [
-      "/images/projects/web/flux-currency/FLUX.png"
-    ],
-    "order": 25,
+    "images": ["/images/projects/web/flux-currency/FLUX.png"],
+    "order": 33,
     "type": "web"
   },
   {
-    "id": 26,
-    "title": "🌤️ AtmosLux Weather",
+    "id": 34,
+    "title": "ðŸŒ¤ï¸ AtmosLux Weather",
     "slug": "atmoslux",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "OpenWeatherMap API"
-    ],
+    "stack": ["HTML5", "CSS3", "JavaScript", "OpenWeatherMap API"],
     "description": "A dynamic weather dashboard providing real-time forecasts, GPS geolocation search, and interactive floating particle designs.",
     "features": [
       "Real-Time Weather Broadcast utilizing GPS Geolocation",
@@ -837,23 +994,16 @@
     "live": "https://imtiazaly.github.io/AtmosLux-weather-App/",
     "github": "https://github.com/imtiazaly/AtmosLux-weather-App",
     "image": "/images/projects/web/atmoslux/AtmosLux.png",
-    "images": [
-      "/images/projects/web/atmoslux/AtmosLux.png"
-    ],
-    "order": 26,
+    "images": ["/images/projects/web/atmoslux/AtmosLux.png"],
+    "order": 34,
     "type": "web"
   },
   {
-    "id": 27,
-    "title": "🌌 Zenith Mission Control",
+    "id": 35,
+    "title": "ðŸŒŒ Zenith Mission Control",
     "slug": "zenith-mission-control",
     "category": "Frontend",
-    "stack": [
-      "ReactJS",
-      "React Context API",
-      "Vite",
-      "CSS3"
-    ],
+    "stack": ["ReactJS", "React Context API", "Vite", "CSS3"],
     "description": "A futuristic task management ecosystem featuring mission nodes, operational pulse statistics, and stateful tracking.",
     "features": [
       "Mission Control Task Nodes and status boards",
@@ -868,23 +1018,18 @@
     "images": [
       "/images/projects/web/zenith-mission-control/Zenith Mission Control.png"
     ],
-    "order": 27,
+    "order": 35,
     "type": "web"
   },
   {
-    "id": 28,
-    "title": "✨ Stellar Tasks To-Do",
+    "id": 36,
+    "title": "âœ¨ Stellar Tasks To-Do",
     "slug": "stellar-tasks",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "LocalStorage"
-    ],
+    "stack": ["HTML5", "CSS3", "JavaScript", "LocalStorage"],
     "description": "A glassmorphic task tracker featuring particle backdrops, task list categorization, and local-storage data persistence.",
     "features": [
-      "Glassmorphism Task Cards & Interfaces",
+      "Glassmorphism Task Cards \u0026 Interfaces",
       "CSS Mesh Gradient Backdrops",
       "Smooth Entry/Exit Animations",
       "Persistent Tasks Storage using client browser memory"
@@ -892,26 +1037,19 @@
     "live": "https://imtiazaly.github.io/STELLAR-TASKS-to-do-list-app/",
     "github": "https://github.com/imtiazaly/STELLAR-TASKS-to-do-list-app",
     "image": "/images/projects/web/stellar-tasks/Stellar Tasks.png",
-    "images": [
-      "/images/projects/web/stellar-tasks/Stellar Tasks.png"
-    ],
-    "order": 28,
+    "images": ["/images/projects/web/stellar-tasks/Stellar Tasks.png"],
+    "order": 36,
     "type": "web"
   },
   {
-    "id": 29,
-    "title": "🔐 CIPHER VAULT",
+    "id": 37,
+    "title": "ðŸ” CIPHER VAULT",
     "slug": "cipher-vault",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "QR Code API"
-    ],
+    "stack": ["HTML5", "CSS3", "JavaScript", "QR Code API"],
     "description": "A cryptographic password utility generating highly customized passwords and packaging them instantly into scannable secure QR codes.",
     "features": [
-      "Cryptographic Strength Meter & Custom Character Slider",
+      "Cryptographic Strength Meter \u0026 Custom Character Slider",
       "Instant Secure QR Code Generation for scanned inputs",
       "Interactive local history logs",
       "High-Tech Sci-Fi themed interfaces"
@@ -919,23 +1057,16 @@
     "live": "https://imtiazaly.github.io/CIPHER-VAULT-random-password-generator/",
     "github": "https://github.com/imtiazaly/CIPHER-VAULT-random-password-generator",
     "image": "/images/projects/web/cipher-vault/CIPHER VAULT.png",
-    "images": [
-      "/images/projects/web/cipher-vault/CIPHER VAULT.png"
-    ],
-    "order": 29,
+    "images": ["/images/projects/web/cipher-vault/CIPHER VAULT.png"],
+    "order": 37,
     "type": "web"
   },
   {
-    "id": 30,
-    "title": "🌌 Chronos Nebula Clock",
+    "id": 38,
+    "title": "ðŸŒŒ Chronos Nebula Clock",
     "slug": "chronos-nebula",
     "category": "Frontend",
-    "stack": [
-      "React 19",
-      "Vite",
-      "Framer Motion",
-      "Bootstrap 5"
-    ],
+    "stack": ["React 19", "Vite", "Framer Motion", "Bootstrap 5"],
     "description": "A celestial orbital clock app mapping time metrics to orbital paths, built with React and advanced motion components.",
     "features": [
       "Orbital time representation tracking hours, minutes, seconds",
@@ -946,23 +1077,16 @@
     "live": "https://imtiazaly.github.io/Clock-React-Project/",
     "github": "https://github.com/imtiazaly/Clock-React-Project",
     "image": "/images/projects/web/chronos-nebula/Chronos Nebula.png",
-    "images": [
-      "/images/projects/web/chronos-nebula/Chronos Nebula.png"
-    ],
-    "order": 30,
+    "images": ["/images/projects/web/chronos-nebula/Chronos Nebula.png"],
+    "order": 38,
     "type": "web"
   },
   {
-    "id": 31,
-    "title": "🧮 QuantumCalc 3D",
+    "id": 39,
+    "title": "ðŸ§® QuantumCalc 3D",
     "slug": "quantum-calc",
     "category": "Frontend",
-    "stack": [
-      "React 19",
-      "Vite",
-      "Bootstrap 5",
-      "Tilt-Effect CSS"
-    ],
+    "stack": ["React 19", "Vite", "Bootstrap 5", "Tilt-Effect CSS"],
     "description": "A responsive React calculator highlighting modern interactive 3D physics, glassmorphic layout, and complete keyboard integrations.",
     "features": [
       "Dynamic 3D Card Tilt effects based on mouse coordinates",
@@ -973,22 +1097,16 @@
     "live": "https://imtiazaly.github.io/QuantumCalc-3D-Immersive-Calculator-React-Project/",
     "github": "https://github.com/imtiazaly/QuantumCalc-3D-Immersive-Calculator-React-Project",
     "image": "/images/projects/web/quantum-calc/QuantumCalc.png",
-    "images": [
-      "/images/projects/web/quantum-calc/QuantumCalc.png"
-    ],
-    "order": 31,
+    "images": ["/images/projects/web/quantum-calc/QuantumCalc.png"],
+    "order": 39,
     "type": "web"
   },
   {
-    "id": 32,
-    "title": "⏱️ ChronosAnalytics Lifespan",
+    "id": 40,
+    "title": "â±ï¸ ChronosAnalytics Lifespan",
     "slug": "chronos-analytics",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-    ],
+    "stack": ["HTML5", "CSS3", "JavaScript"],
     "description": "An analytical lifespan metrics audit reporting exact birthdays, age statistics down to seconds, zodiac data, and astronomical parameters.",
     "features": [
       "Millisecond precision age calculations",
@@ -999,48 +1117,36 @@
     "live": "https://imtiazaly.github.io/ChronosAnalytics-Precision-Age-Analytics-Dashboard/",
     "github": "https://github.com/imtiazaly/ChronosAnalytics-Precision-Age-Analytics-Dashboard",
     "image": "/images/projects/web/chronos-analytics/ChronosAnalytics.png",
-    "images": [
-      "/images/projects/web/chronos-analytics/ChronosAnalytics.png"
-    ],
-    "order": 32,
+    "images": ["/images/projects/web/chronos-analytics/ChronosAnalytics.png"],
+    "order": 40,
     "type": "web"
   },
   {
-    "id": 33,
-    "title": "🕰️ Digital Clock Pro",
+    "id": 41,
+    "title": "ðŸ•°ï¸ Digital Clock Pro",
     "slug": "digital-clock-pro",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-    ],
+    "stack": ["HTML5", "CSS3", "JavaScript"],
     "description": "A customizable digital alarm clock showing dynamic time feeds, integrated alarm management alerts, and multiple design layers.",
     "features": [
-      "Digital & Analog Clock toggles",
+      "Digital \u0026 Analog Clock toggles",
       "Built-In Alarm System with local audio notifications",
       "Day/Night visual theme modes",
-      "Date tracking & display indicators"
+      "Date tracking \u0026 display indicators"
     ],
     "live": "https://imtiazaly.github.io/Digital-Clock",
     "github": "https://github.com/imtiazaly/Digital-Clock",
     "image": "/images/projects/web/digital-clock-pro/Digital Clock Pro.png",
-    "images": [
-      "/images/projects/web/digital-clock-pro/Digital Clock Pro.png"
-    ],
-    "order": 33,
+    "images": ["/images/projects/web/digital-clock-pro/Digital Clock Pro.png"],
+    "order": 41,
     "type": "web"
   },
   {
-    "id": 34,
+    "id": 42,
     "title": "Rock Paper Scissors Premium",
     "slug": "rock-paper-scissors-premium",
     "category": "Frontend",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-    ],
+    "stack": ["HTML5", "CSS3", "JavaScript"],
     "description": "A modern representation of the classic rock-paper-scissors game built with premium glassmorphism layouts and scoreboard metrics.",
     "features": [
       "Sleek Glassmorphic interface cards",
@@ -1054,19 +1160,15 @@
     "images": [
       "/images/projects/web/rock-paper-scissors-premium/Rock Paper Scissors Premium.png"
     ],
-    "order": 34,
+    "order": 42,
     "type": "web"
   },
   {
-    "id": 35,
+    "id": 43,
     "title": "Tic-Tac-Toe Game",
     "slug": "tic-tac-toe-game",
     "category": "Frontend",
-    "stack": [
-      "HTML",
-      "CSS",
-      "JavaScript"
-    ],
+    "stack": ["HTML", "CSS", "JavaScript"],
     "description": "A responsive Tic-Tac-Toe game detailing clean state transitions, win checks, and UI resets.",
     "features": [
       "Responsive playing grid layout",
@@ -1077,21 +1179,16 @@
     "live": "https://imtiazaly.github.io/Tic-Tac-Toe-game/",
     "github": "https://github.com/imtiazaly/Tic-Tac-Toe-game",
     "image": "/images/projects/web/tic-tac-toe-game/Tic-Tac-Toe Game.png",
-    "images": [
-      "/images/projects/web/tic-tac-toe-game/Tic-Tac-Toe Game.png"
-    ],
-    "order": 35,
+    "images": ["/images/projects/web/tic-tac-toe-game/Tic-Tac-Toe Game.png"],
+    "order": 43,
     "type": "web"
   },
   {
-    "id": 36,
+    "id": 44,
     "title": "Amazon Homepage Clone",
     "slug": "amazon-homepage-clone",
     "category": "Frontend",
-    "stack": [
-      "HTML",
-      "CSS"
-    ],
+    "stack": ["HTML", "CSS"],
     "description": "A static design project replicating the complex layout of the Amazon homepage, utilizing header dropdowns and nested product grids.",
     "features": [
       "Classic navigation headers replica",
@@ -1105,18 +1202,15 @@
     "images": [
       "/images/projects/web/amazon-homepage-clone/Amazon Homepage Clone.png"
     ],
-    "order": 36,
+    "order": 44,
     "type": "web"
   },
   {
-    "id": 37,
+    "id": 45,
     "title": "Flexbox Project Layout",
     "slug": "flexbox-project-layout",
     "category": "Frontend",
-    "stack": [
-      "HTML",
-      "CSS"
-    ],
+    "stack": ["HTML", "CSS"],
     "description": "A foundational layout demonstrating CSS Flexbox mechanics, featuring responsive sections and dynamic column flex wrap adjustments.",
     "features": [
       "Responsive web page alignment",
@@ -1130,12 +1224,12 @@
     "images": [
       "/images/projects/web/flexbox-project-layout/Flexbox Project Layout.JPG"
     ],
-    "order": 37,
+    "order": 45,
     "type": "web"
   },
   {
-    "id": 38,
-    "title": "🥗 MacroZone — Daily Nutrition & Macro Tracker",
+    "id": 46,
+    "title": "ðŸ¥— MacroZone â€” Daily Nutrition \u0026 Macro Tracker",
     "slug": "macrozone",
     "category": "Mobile App",
     "stack": [
@@ -1147,12 +1241,12 @@
       "Expo Haptics",
       "Expo Notifications"
     ],
-    "description": "A sleek, modern React Native & Expo mobile application designed for effortless daily nutrition and macronutrient tracking with local offline storage, daily reminders, and instant haptic feedback.",
+    "description": "A sleek, modern React Native \u0026 Expo mobile application designed for effortless daily nutrition and macronutrient tracking with local offline storage, daily reminders, and instant haptic feedback.",
     "features": [
       "Dynamic Macro Dashboard tracking daily Calories, Protein, Carbs, and Fat against target goals",
       "Quick Meal Logging workflow with real-time macro input validation",
-      "Long-Press Item Deletion & Bulk Clear History capabilities",
-      "Native Copy & Share daily nutritional summaries to clipboard or external apps",
+      "Long-Press Item Deletion \u0026 Bulk Clear History capabilities",
+      "Native Copy \u0026 Share daily nutritional summaries to clipboard or external apps",
       "Offline-First Local Storage using AsyncStorage for privacy and instant responsiveness",
       "Built-in Daily Reminder Notifications for scheduled meal logging",
       "Tactile Haptic Feedback integrated for all user actions"
@@ -1165,12 +1259,12 @@
       "/images/projects/mobile/macrozone/add-meal.PNG",
       "/images/projects/mobile/macrozone/All-meals.PNG"
     ],
-    "order": 38,
+    "order": 46,
     "type": "mobile"
   },
   {
-    "id": 39,
-    "title": "🎵 SoundWave — Mobile Audio & Music Player App",
+    "id": 47,
+    "title": "ðŸŽµ SoundWave â€” Mobile Audio \u0026 Music Player App",
     "slug": "spotify-musics-app",
     "category": "Mobile App",
     "stack": [
@@ -1183,7 +1277,7 @@
     "description": "A feature-rich mobile music player application featuring real-time audio playback control, custom progress sliders, playlist queue modal, and volume management.",
     "features": [
       "Real-time audio playback controls (Play, Pause, Skip Next, Skip Previous)",
-      "Custom seek slider with dynamic playback position & duration formatting",
+      "Custom seek slider with dynamic playback position \u0026 duration formatting",
       "Interactive Music Queue Modal displaying upcoming track playlists",
       "Volume slider controls and audio service lifecycle management",
       "High-resolution album artwork renderer and dynamic track information cards"
@@ -1198,12 +1292,12 @@
       "/images/projects/mobile/spotify-player/playlist.jpeg",
       "/images/projects/mobile/spotify-player/setting.jpeg"
     ],
-    "order": 39,
+    "order": 47,
     "type": "mobile"
   },
   {
-    "id": 40,
-    "title": "🔐 Appwrite Auth — React Native Authentication App",
+    "id": 48,
+    "title": "ðŸ” Appwrite Auth â€” React Native Authentication App",
     "slug": "appwrite-auth-app",
     "category": "Mobile App",
     "stack": [
@@ -1216,7 +1310,7 @@
     ],
     "description": "A production-grade mobile authentication app built with React Native and Appwrite BaaS, featuring persistent user sessions, password show/hide toggling, and dark-themed UI.",
     "features": [
-      "Native Appwrite Cloud Account & Session API integrations (Signup, Login, Logout)",
+      "Native Appwrite Cloud Account \u0026 Session API integrations (Signup, Login, Logout)",
       "Persistent Auth Session handling using React Context API",
       "Password visibility toggle with interactive eye icon feedback",
       "Modern dark tech UI theme with custom input badges and error alerts",
@@ -1230,12 +1324,12 @@
       "/images/projects/mobile/appwrite-auth/awa.jpeg",
       "/images/projects/mobile/appwrite-auth/awa3.jpeg"
     ],
-    "order": 40,
+    "order": 48,
     "type": "mobile"
   },
   {
-    "id": 41,
-    "title": "🏬 InventoryPro — Shop & Stock Management App",
+    "id": 49,
+    "title": "ðŸ¬ InventoryPro â€” Shop \u0026 Stock Management App",
     "slug": "shop-management-mobile-app",
     "category": "Mobile App",
     "stack": [
@@ -1248,22 +1342,20 @@
     "description": "A mobile shop inventory management utility built to monitor stock levels, add new inventory items, and track product availability across store items.",
     "features": [
       "Interactive Inventory Dashboard displaying total stock metrics and low-stock warnings",
-      "Create & Add Item workflow with unit price and quantity validation",
+      "Create \u0026 Add Item workflow with unit price and quantity validation",
       "Filterable All Items List with real-time stock status badges (In Stock / Out of Stock)",
       "Clean tabbed screen navigation and safe area layout optimizations"
     ],
     "live": "",
     "github": "https://github.com/imtiazaly/Shop-Management-Mobile-App",
     "image": "/images/projects/mobile/shop-management/shop-app.PNG",
-    "images": [
-      "/images/projects/mobile/shop-management/shop-app.PNG"
-    ],
-    "order": 41,
+    "images": ["/images/projects/mobile/shop-management/shop-app.PNG"],
+    "order": 49,
     "type": "mobile"
   },
   {
-    "id": 42,
-    "title": "🛍️ ShopSphere — E-Commerce Catalog Mobile App",
+    "id": 50,
+    "title": "ðŸ›ï¸ ShopSphere â€” E-Commerce Catalog Mobile App",
     "slug": "shopping-app-react-native",
     "category": "Mobile App",
     "stack": [
@@ -1286,12 +1378,12 @@
       "/images/projects/mobile/shopping/home.PNG",
       "/images/projects/mobile/shopping/details.PNG"
     ],
-    "order": 42,
+    "order": 50,
     "type": "mobile"
   },
   {
-    "id": 43,
-    "title": "🔐 KeyVault — Cryptographic Password Generator App",
+    "id": 51,
+    "title": "ðŸ” KeyVault â€” Cryptographic Password Generator App",
     "slug": "password-generator-app",
     "category": "Mobile App",
     "stack": [
@@ -1305,21 +1397,19 @@
     "features": [
       "Granular password options (Include Uppercase, Lowercase, Numbers, and Symbols)",
       "Interactive slider for precise password length selection (8 to 36 characters)",
-      "Formik form state orchestration & Yup schema validation",
+      "Formik form state orchestration \u0026 Yup schema validation",
       "One-tap copy generated password to system clipboard"
     ],
     "live": "",
     "github": "https://github.com/imtiazaly/Password-Generator-App-React-Native",
     "image": "/images/projects/mobile/password-generator/passgen.PNG",
-    "images": [
-      "/images/projects/mobile/password-generator/passgen.PNG"
-    ],
-    "order": 43,
+    "images": ["/images/projects/mobile/password-generator/passgen.PNG"],
+    "order": 51,
     "type": "mobile"
   },
   {
-    "id": 44,
-    "title": "💱 FXConvert — Real-Time Currency Converter App",
+    "id": 52,
+    "title": "ðŸ’± FXConvert â€” Real-Time Currency Converter App",
     "slug": "currency-converter-app",
     "category": "Mobile App",
     "stack": [
@@ -1342,12 +1432,12 @@
       "/images/projects/mobile/currency-converter/mainScreen.PNG",
       "/images/projects/mobile/currency-converter/counPicker.PNG"
     ],
-    "order": 44,
+    "order": 52,
     "type": "mobile"
   },
   {
-    "id": 45,
-    "title": "🧭 Navigate & Explore — React Native Router Demo",
+    "id": 53,
+    "title": "ðŸ§­ Navigate \u0026 Explore â€” React Native Router Demo",
     "slug": "navigate-explore-react-native",
     "category": "Mobile App",
     "stack": [
@@ -1369,20 +1459,15 @@
       "/images/projects/mobile/navigate-explore/home.PNG",
       "/images/projects/mobile/navigate-explore/details.PNG"
     ],
-    "order": 45,
+    "order": 53,
     "type": "mobile"
   },
   {
-    "id": 46,
-    "title": "❌⭕ Tic-Tac-Toe — Mobile Game",
+    "id": 54,
+    "title": "âŒâ­• Tic-Tac-Toe â€” Mobile Game",
     "slug": "tic-tac-toe-app",
     "category": "Mobile App",
-    "stack": [
-      "React Native",
-      "TypeScript",
-      "Snackbar Alerts",
-      "Vector Icons"
-    ],
+    "stack": ["React Native", "TypeScript", "Snackbar Alerts", "Vector Icons"],
     "description": "An interactive two-player Tic-Tac-Toe game built with React Native, featuring turn indicators, winner detection algorithms, and game reset options.",
     "features": [
       "3x3 Stateful Grid Board evaluating combinations for X and O",
@@ -1397,19 +1482,15 @@
       "/images/projects/mobile/tic-tac-toe/play.PNG",
       "/images/projects/mobile/tic-tac-toe/result.PNG"
     ],
-    "order": 46,
+    "order": 54,
     "type": "mobile"
   },
   {
-    "id": 47,
-    "title": "🎲 Roll The Dice — Interactive Mobile App",
+    "id": 55,
+    "title": "ðŸŽ² Roll The Dice â€” Interactive Mobile App",
     "slug": "roll-the-dice-app",
     "category": "Mobile App",
-    "stack": [
-      "React Native",
-      "TypeScript",
-      "Haptic Feedback"
-    ],
+    "stack": ["React Native", "TypeScript", "Haptic Feedback"],
     "description": "A playful interactive dice rolling application using dynamic image swapping algorithms and tactile haptic feedback upon dice roll actions.",
     "features": [
       "Randomized 6-sided dice roll generator algorithm",
@@ -1424,22 +1505,19 @@
       "/images/projects/mobile/roll-the-dice/roll2.PNG",
       "/images/projects/mobile/roll-the-dice/roll3.PNG"
     ],
-    "order": 47,
+    "order": 55,
     "type": "mobile"
   },
   {
-    "id": 48,
-    "title": "🎨 ColorVibe — Dynamic Background Changer",
+    "id": 56,
+    "title": "ðŸŽ¨ ColorVibe â€” Dynamic Background Changer",
     "slug": "bg-changer-app",
     "category": "Mobile App",
-    "stack": [
-      "React Native",
-      "TypeScript"
-    ],
+    "stack": ["React Native", "TypeScript"],
     "description": "A mobile utility app that generates random hexadecimal colors and dynamically updates screen background and status bar styles on tap.",
     "features": [
       "Random Hexadecimal color code generator algorithm",
-      "Dynamic screen background & mobile status bar color synchronization",
+      "Dynamic screen background \u0026 mobile status bar color synchronization",
       "Hexadecimal color code string badge display"
     ],
     "live": "",
@@ -1450,23 +1528,18 @@
       "/images/projects/mobile/bg-changer/bg2.PNG",
       "/images/projects/mobile/bg-changer/bg3.PNG"
     ],
-    "order": 48,
+    "order": 56,
     "type": "mobile"
   },
   {
-    "id": 49,
-    "title": "🎴 Styler — Component Layout Showcase",
+    "id": 57,
+    "title": "ðŸŽ´ Styler â€” Component Layout Showcase",
     "slug": "styler02-ui-showcase",
     "category": "Mobile App",
-    "stack": [
-      "React Native",
-      "TypeScript",
-      "ScrollView",
-      "FlatList"
-    ],
+    "stack": ["React Native", "TypeScript", "ScrollView", "FlatList"],
     "description": "A comprehensive UI component library showcase illustrating React Native styling patterns, card lists, elevated pressables, and contact lists.",
     "features": [
-      "FlatCards & ElevatedCards horizontal scroll views",
+      "FlatCards \u0026 ElevatedCards horizontal scroll views",
       "FancyCard image layouts with rich typography and call-to-actions",
       "ContactList component utilizing FlatList for efficient memory rendering"
     ],
@@ -1477,42 +1550,33 @@
       "/images/projects/mobile/styler/sty1.PNG",
       "/images/projects/mobile/styler/sty2.PNG"
     ],
-    "order": 49,
+    "order": 57,
     "type": "mobile"
   },
   {
-    "id": 50,
-    "title": "🎨 Basic UI Patterns with React Native",
+    "id": 58,
+    "title": "ðŸŽ¨ Basic UI Patterns with React Native",
     "slug": "basic-ui-react-native",
     "category": "Mobile App",
-    "stack": [
-      "React Native",
-      "JavaScript",
-      "StyleSheet"
-    ],
+    "stack": ["React Native", "JavaScript", "StyleSheet"],
     "description": "A foundational React Native practice application focused on mastering core mobile layout primitives, Flexbox positioning, and typography.",
     "features": [
       "Flexbox layout experiments (flexDirection, justifyContent, alignItems)",
-      "Custom button styling & responsive view container structures"
+      "Custom button styling \u0026 responsive view container structures"
     ],
     "live": "",
     "github": "https://github.com/imtiazaly/Basic-UI-with-React-Native",
     "image": "/images/projects/mobile/basic-ui/ui.PNG",
-    "images": [
-      "/images/projects/mobile/basic-ui/ui.PNG"
-    ],
-    "order": 50,
+    "images": ["/images/projects/mobile/basic-ui/ui.PNG"],
+    "order": 58,
     "type": "mobile"
   },
   {
-    "id": 51,
-    "title": "🎓 React Native Practice Sandbox",
+    "id": 59,
+    "title": "ðŸŽ“ React Native Practice Sandbox",
     "slug": "learn-react-native",
     "category": "Mobile App",
-    "stack": [
-      "React Native",
-      "JavaScript"
-    ],
+    "stack": ["React Native", "JavaScript"],
     "description": "Hands-on learning practice repository created while mastering React Native core concepts, component lifecycle, and styling rules.",
     "features": [
       "Practice components exploring core React Native views and components",
@@ -1527,7 +1591,7 @@
       "/images/projects/mobile/native-concepts/explore.PNG",
       "/images/projects/mobile/native-concepts/profile.PNG"
     ],
-    "order": 51,
+    "order": 59,
     "type": "mobile"
   }
 ]
