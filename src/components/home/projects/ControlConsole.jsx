@@ -1,5 +1,15 @@
 import { useNavigate } from "react-router-dom";
-import { FiArrowRight, FiLayers } from "react-icons/fi";
+import {
+  FiArrowRight,
+  FiLayers,
+  FiStar,
+  FiBriefcase,
+  FiAward,
+  FiCode,
+  FiZap,
+  FiGlobe,
+  FiSmartphone,
+} from "react-icons/fi";
 
 export default function ControlConsole({
   isDark,
@@ -14,23 +24,23 @@ export default function ControlConsole({
   const navigate = useNavigate();
 
   const originTabs = [
-    { id: "all", label: "All", emoji: "⭐", count: originCounts.all },
+    { id: "all", label: "All", Icon: FiStar, count: originCounts.all },
     {
       id: "company",
       label: "Company",
-      emoji: "🏢",
+      Icon: FiBriefcase,
       count: originCounts.company,
     },
     {
       id: "internship",
       label: "Internship",
-      emoji: "🎓",
+      Icon: FiAward,
       count: originCounts.internship,
     },
     {
       id: "personal",
       label: "Personal",
-      emoji: "🚀",
+      Icon: FiCode,
       count: originCounts.personal,
     },
   ];
@@ -39,14 +49,14 @@ export default function ControlConsole({
     {
       id: "all",
       label: "All Platforms",
-      emoji: "⚡",
+      Icon: FiZap,
       count: platformCounts.all,
     },
-    { id: "web", label: "Web Apps", emoji: "🌐", count: platformCounts.web },
+    { id: "web", label: "Web Apps", Icon: FiGlobe, count: platformCounts.web },
     {
       id: "mobile",
       label: "Mobile Apps",
-      emoji: "📱",
+      Icon: FiSmartphone,
       count: platformCounts.mobile,
     },
   ];
@@ -70,6 +80,7 @@ export default function ControlConsole({
               .filter((tab) => tab.count > 0)
               .map((tab) => {
                 const active = originFilter === tab.id;
+                const Icon = tab.Icon;
                 return (
                   <button
                     key={tab.id}
@@ -82,7 +93,7 @@ export default function ControlConsole({
                           : "bg-slate-100 text-slate-700 border-slate-300 hover:border-indigo-400"
                     }`}
                   >
-                    <span>{tab.emoji}</span>
+                    <Icon className="w-3.5 h-3.5 shrink-0" />
                     <span>{tab.label}</span>
                     <span
                       className={`px-2 py-0.5 rounded-full text-[11px] font-black ${
@@ -125,6 +136,7 @@ export default function ControlConsole({
               .filter((tab) => tab.count > 0)
               .map((tab) => {
                 const active = platformFilter === tab.id;
+                const Icon = tab.Icon;
                 return (
                   <button
                     key={tab.id}
@@ -139,7 +151,7 @@ export default function ControlConsole({
                           : "bg-slate-100 text-slate-700 border-slate-300 hover:border-indigo-400"
                     }`}
                   >
-                    <span>{tab.emoji}</span>
+                    <Icon className="w-3.5 h-3.5 shrink-0" />
                     <span>{tab.label}</span>
                     <span className="opacity-80 font-black">({tab.count})</span>
                   </button>
