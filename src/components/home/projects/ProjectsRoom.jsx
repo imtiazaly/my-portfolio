@@ -290,7 +290,7 @@ export default function ProjectsRoom() {
     <div
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
-      className="relative w-full min-h-[670px] lg:h-[calc(100vh-190px)] lg:max-h-[660px] overflow-hidden border-y border-indigo-500/20 flex flex-col justify-center py-5"
+      className="relative w-full min-h-[670px] lg:h-[calc(100vh-185px)] lg:max-h-[680px] overflow-hidden border-y border-indigo-500/20 flex flex-col justify-end pt-16 pb-3"
     >
       <div className="absolute inset-0 z-0">
         <Canvas

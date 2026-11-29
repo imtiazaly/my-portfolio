@@ -52,7 +52,7 @@ export default function ControlConsole({
   ];
 
   return (
-    <div className="w-full max-w-5xl mx-auto px-4 md:px-6 mt-8">
+    <div className="w-full max-w-5xl mx-auto px-4 md:px-6 mt-3">
       <div
         className={`relative rounded-[24px] p-4 md:p-5 border backdrop-blur-xl select-none transition-colors ${
           isDark
