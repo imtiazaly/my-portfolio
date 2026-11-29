@@ -2,7 +2,7 @@ import { useState, useMemo } from "react";
 import ProjectScreens from "./ProjectScreens";
 import projectsData from "../../../data/projects";
 import ControlConsole from "./ControlConsole";
-import { Canvas } from "@react-three/fiber";
+import { Canvas, useFrame } from "@react-three/fiber";
 import { PerspectiveCamera, MeshReflectorMaterial } from "@react-three/drei";
 import { useTheme } from "../../../context/ThemeContext";
 
@@ -223,6 +223,15 @@ function RoomLighting({ isDark }) {
   );
 }
 
+function CameraRig() {
+  useFrame(({ camera, pointer }) => {
+    camera.position.x += (pointer.x * 0.45 - camera.position.x) * 0.05;
+    camera.position.y += (0.2 + pointer.y * 0.2 - camera.position.y) * 0.05;
+    camera.lookAt(0, 0, -2);
+  });
+  return null;
+}
+
 // --- Main Export ---
 export default function ProjectsRoom() {
   const { theme } = useTheme();
@@ -279,18 +288,30 @@ export default function ProjectsRoom() {
   }, [originFilter, platformFilter]);
 
   return (
-    <div className="w-full h-[620px] md:h-[680px] overflow-hidden border-y border-indigo-500/20">
-      <Canvas
-        shadows
-        dpr={[1, 1.5]}
-        gl={{ alpha: false }}
-        style={{ background: bgColor }}
-      >
-        <fog attach="fog" args={[bgColor, 11, 22]} />
-        <PerspectiveCamera makeDefault position={[0, 0.2, 5.2]} fov={60} />
-        <RoomLighting isDark={isDark} />
-        <RoomShell isDark={isDark} />
-        <ProjectScreens projects={featuredProjects} isDark={isDark} />
+    <div className="relative w-full min-h-[760px] overflow-hidden border-y border-indigo-500/20 flex flex-col justify-center py-12">
+      {/* Real 3D Control Room Stage */}
+      <div className="absolute inset-0 z-0">
+        <Canvas
+          shadows
+          dpr={[1, 1.5]}
+          gl={{ alpha: false }}
+          style={{ background: bgColor }}
+        >
+          <fog attach="fog" args={[bgColor, 11, 22]} />
+          <PerspectiveCamera makeDefault position={[0, 0.2, 5.2]} fov={60} />
+          <CameraRig />
+          <RoomLighting isDark={isDark} />
+          <RoomShell isDark={isDark} />
+        </Canvas>
+      </div>
+
+      {/* Crisp Interactive Screens & Console Inside the Room */}
+      <div className="relative z-10 w-full flex flex-col items-center">
+        <ProjectScreens
+          projects={featuredProjects}
+          isDark={isDark}
+          filterKey={`${originFilter}-${platformFilter}`}
+        />
         <ControlConsole
           isDark={isDark}
           originFilter={originFilter}
@@ -301,7 +322,7 @@ export default function ProjectsRoom() {
           platformCounts={platformCounts}
           totalCount={projectsData.length}
         />
-      </Canvas>
+      </div>
     </div>
   );
 }
