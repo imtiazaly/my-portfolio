@@ -34,7 +34,7 @@ export default function ProjectScreens({ projects, isDark, filterKey }) {
   };
 
   return (
-    <div className="w-full max-w-[980px] mx-auto px-4 md:px-6 lg:scale-[0.94]">
+    <div className="w-full max-w-5xl mx-auto px-4 md:px-6 mt-4">
       <AnimatePresence mode="wait">
         <motion.div
           key={filterKey}

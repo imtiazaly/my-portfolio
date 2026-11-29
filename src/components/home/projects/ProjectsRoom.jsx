@@ -279,8 +279,7 @@ export default function ProjectsRoom() {
   }, [originFilter, platformFilter]);
 
   return (
-    <div className="relative w-full min-h-[760px] overflow-hidden border-y border-indigo-500/20 flex flex-col justify-center py-12">
-      {/* Real 3D Control Room Stage */}
+    <div className="relative w-full min-h-[670px] lg:h-[calc(100vh-190px)] lg:max-h-[660px] overflow-hidden border-y border-indigo-500/20 flex flex-col justify-center py-5">
       <div className="absolute inset-0 z-0">
         <Canvas
           shadows
@@ -294,7 +293,6 @@ export default function ProjectsRoom() {
           <RoomShell isDark={isDark} />
         </Canvas>
       </div>
-
       {/* Crisp Interactive Screens & Console Inside the Room */}
       <div className="relative z-10 w-full flex flex-col items-center">
         <ProjectScreens
