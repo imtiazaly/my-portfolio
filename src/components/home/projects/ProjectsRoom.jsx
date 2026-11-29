@@ -1,4 +1,5 @@
 import { useState, useMemo } from "react";
+import ProjectScreens from "./ProjectScreens";
 import projectsData from "../../../data/projects";
 import ControlConsole from "./ControlConsole";
 import { Canvas } from "@react-three/fiber";
@@ -289,6 +290,7 @@ export default function ProjectsRoom() {
         <PerspectiveCamera makeDefault position={[0, 0.2, 5.2]} fov={60} />
         <RoomLighting isDark={isDark} />
         <RoomShell isDark={isDark} />
+        <ProjectScreens projects={featuredProjects} isDark={isDark} />
         <ControlConsole
           isDark={isDark}
           originFilter={originFilter}
