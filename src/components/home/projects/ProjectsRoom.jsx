@@ -2,7 +2,7 @@ import { useState, useMemo } from "react";
 import ProjectScreens from "./ProjectScreens";
 import projectsData from "../../../data/projects";
 import ControlConsole from "./ControlConsole";
-import { Canvas, useFrame } from "@react-three/fiber";
+import { Canvas } from "@react-three/fiber";
 import { PerspectiveCamera, MeshReflectorMaterial } from "@react-three/drei";
 import { useTheme } from "../../../context/ThemeContext";
 
@@ -223,15 +223,6 @@ function RoomLighting({ isDark }) {
   );
 }
 
-function CameraRig() {
-  useFrame(({ camera, pointer }) => {
-    camera.position.x += (pointer.x * 0.45 - camera.position.x) * 0.05;
-    camera.position.y += (0.2 + pointer.y * 0.2 - camera.position.y) * 0.05;
-    camera.lookAt(0, 0, -2);
-  });
-  return null;
-}
-
 // --- Main Export ---
 export default function ProjectsRoom() {
   const { theme } = useTheme();
@@ -299,7 +290,6 @@ export default function ProjectsRoom() {
         >
           <fog attach="fog" args={[bgColor, 11, 22]} />
           <PerspectiveCamera makeDefault position={[0, 0.2, 5.2]} fov={60} />
-          <CameraRig />
           <RoomLighting isDark={isDark} />
           <RoomShell isDark={isDark} />
         </Canvas>
