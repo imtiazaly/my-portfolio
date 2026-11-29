@@ -66,36 +66,38 @@ export default function ControlConsole({
         {/* Row 1: Origin Filters + Explore All */}
         <div className="flex flex-wrap items-center justify-between gap-3 pb-3.5 border-b border-indigo-500/20">
           <div className="flex flex-wrap items-center gap-2">
-            {originTabs.map((tab) => {
-              const active = originFilter === tab.id;
-              return (
-                <button
-                  key={tab.id}
-                  onClick={() => setOriginFilter(tab.id)}
-                  className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs md:text-sm font-extrabold tracking-wide transition-all cursor-pointer border ${
-                    active
-                      ? "bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white border-transparent shadow-[0_0_20px_rgba(168,85,247,0.45)] scale-[1.03]"
-                      : isDark
-                        ? "bg-[#1a1040]/85 text-indigo-200/85 border-indigo-500/25 hover:border-indigo-400/60 hover:text-white"
-                        : "bg-slate-100 text-slate-700 border-slate-300 hover:border-indigo-400"
-                  }`}
-                >
-                  <span>{tab.emoji}</span>
-                  <span>{tab.label}</span>
-                  <span
-                    className={`px-2 py-0.5 rounded-full text-[11px] font-black ${
+            {originTabs
+              .filter((tab) => tab.count > 0)
+              .map((tab) => {
+                const active = originFilter === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    onClick={() => setOriginFilter(tab.id)}
+                    className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs md:text-sm font-extrabold tracking-wide transition-all cursor-pointer border ${
                       active
-                        ? "bg-white/20 text-white"
+                        ? "bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white border-transparent shadow-[0_0_20px_rgba(168,85,247,0.45)] scale-[1.03]"
                         : isDark
-                          ? "bg-indigo-500/20 text-indigo-300"
-                          : "bg-indigo-100 text-indigo-700"
+                          ? "bg-[#1a1040]/85 text-indigo-200/85 border-indigo-500/25 hover:border-indigo-400/60 hover:text-white"
+                          : "bg-slate-100 text-slate-700 border-slate-300 hover:border-indigo-400"
                     }`}
                   >
-                    {tab.count}
-                  </span>
-                </button>
-              );
-            })}
+                    <span>{tab.emoji}</span>
+                    <span>{tab.label}</span>
+                    <span
+                      className={`px-2 py-0.5 rounded-full text-[11px] font-black ${
+                        active
+                          ? "bg-white/20 text-white"
+                          : isDark
+                            ? "bg-indigo-500/20 text-indigo-300"
+                            : "bg-indigo-100 text-indigo-700"
+                      }`}
+                    >
+                      {tab.count}
+                    </span>
+                  </button>
+                );
+              })}
           </div>
 
           <button
@@ -119,28 +121,30 @@ export default function ControlConsole({
           </span>
 
           <div className="flex flex-wrap items-center gap-2">
-            {platformTabs.map((tab) => {
-              const active = platformFilter === tab.id;
-              return (
-                <button
-                  key={tab.id}
-                  onClick={() => setPlatformFilter(tab.id)}
-                  className={`flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs font-extrabold tracking-wide transition-all cursor-pointer border ${
-                    active
-                      ? isDark
-                        ? "bg-cyan-500/20 text-cyan-300 border-cyan-400 shadow-[0_0_15px_rgba(34,211,238,0.35)]"
-                        : "bg-indigo-600 text-white border-indigo-600 shadow-md"
-                      : isDark
-                        ? "bg-[#150c36]/85 text-slate-300 border-indigo-500/20 hover:border-cyan-400/50"
-                        : "bg-slate-100 text-slate-700 border-slate-300 hover:border-indigo-400"
-                  }`}
-                >
-                  <span>{tab.emoji}</span>
-                  <span>{tab.label}</span>
-                  <span className="opacity-80 font-black">({tab.count})</span>
-                </button>
-              );
-            })}
+            {platformTabs
+              .filter((tab) => tab.count > 0)
+              .map((tab) => {
+                const active = platformFilter === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    onClick={() => setPlatformFilter(tab.id)}
+                    className={`flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs font-extrabold tracking-wide transition-all cursor-pointer border ${
+                      active
+                        ? isDark
+                          ? "bg-cyan-500/20 text-cyan-300 border-cyan-400 shadow-[0_0_15px_rgba(34,211,238,0.35)]"
+                          : "bg-indigo-600 text-white border-indigo-600 shadow-md"
+                        : isDark
+                          ? "bg-[#150c36]/85 text-slate-300 border-indigo-500/20 hover:border-cyan-400/50"
+                          : "bg-slate-100 text-slate-700 border-slate-300 hover:border-indigo-400"
+                    }`}
+                  >
+                    <span>{tab.emoji}</span>
+                    <span>{tab.label}</span>
+                    <span className="opacity-80 font-black">({tab.count})</span>
+                  </button>
+                );
+              })}
           </div>
         </div>
       </div>
