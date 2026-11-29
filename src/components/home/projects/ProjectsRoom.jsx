@@ -6,7 +6,7 @@ import { Canvas, useFrame } from "@react-three/fiber";
 import { PerspectiveCamera, MeshReflectorMaterial } from "@react-three/drei";
 import { useTheme } from "../../../context/ThemeContext";
 
-const PILLAR_Z_POSITIONS = [-3.6, -1.2, 1.2, 3.6];
+const PILLAR_Z_POSITIONS = [0.6, 3.2];
 
 // --- Room Geometry & Architecture ---
 function RoomShell({ isDark }) {
@@ -20,7 +20,7 @@ function RoomShell({ isDark }) {
   return (
     <group>
       {/* Back Wall */}
-      <mesh position={[0, 0.5, -4]} receiveShadow>
+      <mesh position={[0, 0.5, -2.4]} receiveShadow>
         <planeGeometry args={[16, 8]} />
         <meshStandardMaterial
           color={wallColor}
@@ -133,11 +133,11 @@ function RoomShell({ isDark }) {
       ))}
 
       {/* Back Wall Baseboard & Top Neon Cove Strips */}
-      <mesh position={[0, -2.42, -3.95]}>
+      <mesh position={[0, -2.42, -2.35]}>
         <boxGeometry args={[12.8, 0.06, 0.06]} />
         <meshBasicMaterial color={neonIndigo} />
       </mesh>
-      <mesh position={[0, 3.45, -3.95]}>
+      <mesh position={[0, 3.45, -2.35]}>
         <boxGeometry args={[12.8, 0.06, 0.06]} />
         <meshBasicMaterial color={neonPink} />
       </mesh>

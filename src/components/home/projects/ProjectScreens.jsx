@@ -55,16 +55,16 @@ export default function ProjectScreens({ projects, isDark, filterKey }) {
                 {project ? (
                   <div
                     onClick={(e) => handleCardClick(project.slug, e)}
-                    className="group relative h-full rounded-[24px] p-[2px] overflow-hidden cursor-pointer select-none transition-all duration-300 hover:-translate-y-1.5"
+                    className="group glow-card-wrapper rounded-[24px] p-[1px] h-full cursor-pointer select-none transition-all duration-300 hover:-translate-y-1.5"
                   >
                     {/* Moving Neon Border */}
                     <div className="glow-card-border rounded-[24px]" />
 
                     <div
-                      className={`relative z-10 w-full h-full rounded-[23px] overflow-hidden flex flex-col border backdrop-blur-md ${
+                      className={`relative z-10 w-full h-full rounded-[23px] overflow-hidden flex flex-col border ${
                         isDark
-                          ? "bg-[#160f38]/95 border-[#2d1e5a] text-white shadow-[0_20px_50px_rgba(15,8,45,0.75)]"
-                          : "bg-white/95 border-slate-200 text-slate-900 shadow-[0_20px_45px_rgba(79,70,229,0.12)]"
+                          ? "bg-[#160f38] border-[#2d1e5a] text-white shadow-[0_20px_50px_rgba(15,8,45,0.75)]"
+                          : "bg-[#ffffff] border-slate-200 text-slate-900 shadow-[0_20px_45px_rgba(79,70,229,0.12)]"
                       }`}
                     >
                       {/* Mock Browser Frame */}
