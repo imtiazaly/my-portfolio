@@ -1,56 +1,168 @@
 import { Canvas } from "@react-three/fiber";
-import { PerspectiveCamera } from "@react-three/drei";
+import { PerspectiveCamera, MeshReflectorMaterial } from "@react-three/drei";
 import { useTheme } from "../../../context/ThemeContext";
 
-// --- Room Geometry ---
+const PILLAR_Z_POSITIONS = [-3.6, -1.2, 1.2, 3.6];
+
+// --- Room Geometry & Architecture ---
 function RoomShell({ isDark }) {
+  const wallColor = isDark ? "#28195e" : "#d8d2ee";
+  const sideWallColor = isDark ? "#211450" : "#cfc8e8";
+  const pillarColor = isDark ? "#342278" : "#beb5df";
+  const neonIndigo = isDark ? "#6366f1" : "#4f46e5";
+  const neonPink = isDark ? "#ec4899" : "#db2777";
+  const neonCyan = isDark ? "#22d3ee" : "#0891b2";
+
   return (
     <group>
       {/* Back Wall */}
-      <mesh position={[0, 0, -4]} receiveShadow>
-        <planeGeometry args={[20, 10]} />
+      <mesh position={[0, 0.5, -4]} receiveShadow>
+        <planeGeometry args={[16, 8]} />
         <meshStandardMaterial
-          color={isDark ? "#1a0f3d" : "#c8c0e8"}
-          roughness={0.9}
-        />
-      </mesh>
-
-      {/* Floor */}
-      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -2.5, 0]} receiveShadow>
-        <planeGeometry args={[20, 12]} />
-        <meshStandardMaterial
-          color={isDark ? "#120a30" : "#d0c8e8"}
-          roughness={0.2}
-          metalness={0.6}
-        />
-      </mesh>
-
-      {/* Ceiling */}
-      <mesh rotation={[Math.PI / 2, 0, 0]} position={[0, 3.5, 0]}>
-        <planeGeometry args={[20, 12]} />
-        <meshStandardMaterial
-          color={isDark ? "#0f0828" : "#dcd8f0"}
-          roughness={1}
+          color={wallColor}
+          roughness={0.85}
+          metalness={0.15}
         />
       </mesh>
 
       {/* Left Wall */}
-      <mesh rotation={[0, Math.PI / 2, 0]} position={[-6, 0, 0]}>
-        <planeGeometry args={[12, 10]} />
+      <mesh
+        rotation={[0, Math.PI / 2, 0]}
+        position={[-6.5, 0.5, 0]}
+        receiveShadow
+      >
+        <planeGeometry args={[14, 8]} />
         <meshStandardMaterial
-          color={isDark ? "#160d38" : "#ccc4e4"}
-          roughness={0.8}
+          color={sideWallColor}
+          roughness={0.85}
+          metalness={0.15}
         />
       </mesh>
 
       {/* Right Wall */}
-      <mesh rotation={[0, -Math.PI / 2, 0]} position={[6, 0, 0]}>
-        <planeGeometry args={[12, 10]} />
+      <mesh
+        rotation={[0, -Math.PI / 2, 0]}
+        position={[6.5, 0.5, 0]}
+        receiveShadow
+      >
+        <planeGeometry args={[14, 8]} />
         <meshStandardMaterial
-          color={isDark ? "#160d38" : "#ccc4e4"}
-          roughness={0.8}
+          color={sideWallColor}
+          roughness={0.85}
+          metalness={0.15}
         />
       </mesh>
+
+      {/* Ceiling */}
+      <mesh rotation={[Math.PI / 2, 0, 0]} position={[0, 3.6, 0]}>
+        <planeGeometry args={[16, 14]} />
+        <meshStandardMaterial
+          color={isDark ? "#1a0f42" : "#e5e0f5"}
+          roughness={0.95}
+        />
+      </mesh>
+
+      {/* Reflective Glossy Floor */}
+      <mesh
+        rotation={[-Math.PI / 2, 0, 0]}
+        position={[0, -2.5, 0]}
+        receiveShadow
+      >
+        <planeGeometry args={[16, 14]} />
+        <MeshReflectorMaterial
+          blur={[300, 80]}
+          resolution={512}
+          mixBlur={0.9}
+          mixStrength={isDark ? 35 : 15}
+          roughness={0.35}
+          depthScale={1}
+          minDepthThreshold={0.4}
+          maxDepthThreshold={1.4}
+          color={isDark ? "#09041c" : "#c7bfe3"}
+          metalness={0.65}
+          mirror={isDark ? 0.5 : 0.25}
+        />
+      </mesh>
+
+      {/* Subtle Floor Tech Grid */}
+      <gridHelper
+        args={[
+          14,
+          24,
+          isDark ? "#4f46e5" : "#818cf8",
+          isDark ? "#23174d" : "#b8b0d8",
+        ]}
+        position={[0, -2.49, 0]}
+      />
+
+      {/* Side Structural Pillars + Vertical Neon Strips */}
+      {PILLAR_Z_POSITIONS.map((z, idx) => (
+        <group key={idx}>
+          {/* Left Pillar */}
+          <mesh position={[-6.25, 0.5, z]} castShadow receiveShadow>
+            <boxGeometry args={[0.5, 6.2, 0.45]} />
+            <meshStandardMaterial
+              color={pillarColor}
+              roughness={0.5}
+              metalness={0.4}
+            />
+          </mesh>
+          <mesh position={[-5.99, 0.5, z]}>
+            <boxGeometry args={[0.04, 5.6, 0.06]} />
+            <meshBasicMaterial color={idx % 2 === 0 ? neonIndigo : neonCyan} />
+          </mesh>
+
+          {/* Right Pillar */}
+          <mesh position={[6.25, 0.5, z]} castShadow receiveShadow>
+            <boxGeometry args={[0.5, 6.2, 0.45]} />
+            <meshStandardMaterial
+              color={pillarColor}
+              roughness={0.5}
+              metalness={0.4}
+            />
+          </mesh>
+          <mesh position={[5.99, 0.5, z]}>
+            <boxGeometry args={[0.04, 5.6, 0.06]} />
+            <meshBasicMaterial color={idx % 2 === 0 ? neonPink : neonCyan} />
+          </mesh>
+        </group>
+      ))}
+
+      {/* Back Wall Baseboard & Top Neon Cove Strips */}
+      <mesh position={[0, -2.42, -3.95]}>
+        <boxGeometry args={[12.8, 0.06, 0.06]} />
+        <meshBasicMaterial color={neonIndigo} />
+      </mesh>
+      <mesh position={[0, 3.45, -3.95]}>
+        <boxGeometry args={[12.8, 0.06, 0.06]} />
+        <meshBasicMaterial color={neonPink} />
+      </mesh>
+
+      {/* Side Wall Floor Neon Rails */}
+      <mesh position={[-6.42, -2.44, 0]}>
+        <boxGeometry args={[0.06, 0.06, 11]} />
+        <meshBasicMaterial color={neonCyan} />
+      </mesh>
+      <mesh position={[6.42, -2.44, 0]}>
+        <boxGeometry args={[0.06, 0.06, 11]} />
+        <meshBasicMaterial color={neonPink} />
+      </mesh>
+
+      {/* Ceiling Central Light Fixture */}
+      <group position={[0, 3.52, -1]}>
+        <mesh>
+          <boxGeometry args={[5.5, 0.08, 1.2]} />
+          <meshStandardMaterial
+            color={pillarColor}
+            roughness={0.4}
+            metalness={0.6}
+          />
+        </mesh>
+        <mesh position={[0, -0.05, 0]}>
+          <planeGeometry args={[5.1, 0.9]} />
+          <meshBasicMaterial color={isDark ? "#818cf8" : "#ffffff"} />
+        </mesh>
+      </group>
     </group>
   );
 }
@@ -59,30 +171,49 @@ function RoomShell({ isDark }) {
 function RoomLighting({ isDark }) {
   return (
     <>
-      <ambientLight intensity={isDark ? 1.5 : 1.2} />
+      <ambientLight intensity={isDark ? 1.8 : 1.3} />
+      <hemisphereLight
+        args={[
+          isDark ? "#818cf8" : "#ffffff",
+          isDark ? "#1e1045" : "#c8c0e8",
+          isDark ? 1.4 : 0.4,
+        ]}
+      />
 
+      {/* Main Ceiling Downlight */}
       <pointLight
-        position={[0, 3, -1]}
-        intensity={isDark ? 15 : 5}
+        position={[0, 3.1, -1]}
+        intensity={isDark ? 45 : 6}
         color="#6366f1"
-        distance={15}
-        decay={2}
+        distance={20}
+        decay={1.5}
       />
 
+      {/* Left Purple Accent */}
       <pointLight
-        position={[-4, 1, -2]}
-        intensity={isDark ? 10 : 3}
+        position={[-4.5, 1.2, -1.5]}
+        intensity={isDark ? 30 : 4}
         color="#a855f7"
-        distance={12}
-        decay={2}
+        distance={16}
+        decay={1.5}
       />
 
+      {/* Right Pink Accent */}
       <pointLight
-        position={[4, 1, -2]}
-        intensity={isDark ? 10 : 3}
+        position={[4.5, 1.2, -1.5]}
+        intensity={isDark ? 30 : 4}
         color="#ec4899"
-        distance={12}
-        decay={2}
+        distance={16}
+        decay={1.5}
+      />
+
+      {/* Front Fill Light */}
+      <pointLight
+        position={[0, 0.5, 4]}
+        intensity={isDark ? 20 : 3}
+        color="#22d3ee"
+        distance={16}
+        decay={1.5}
       />
     </>
   );
@@ -92,15 +223,18 @@ function RoomLighting({ isDark }) {
 export default function ProjectsRoom() {
   const { theme } = useTheme();
   const isDark = theme === "dark";
+  const bgColor = isDark ? "#070316" : "#e8e4f5";
 
   return (
-    <div className="w-full h-[600px] rounded-[32px] overflow-hidden border border-indigo-500/20">
+    <div className="w-full h-[620px] md:h-[680px] overflow-hidden border-y border-indigo-500/20">
       <Canvas
         shadows
+        dpr={[1, 1.5]}
         gl={{ alpha: false }}
-        style={{ background: isDark ? "#080418" : "#e8e4f5" }}
+        style={{ background: bgColor }}
       >
-        <PerspectiveCamera makeDefault position={[0, 0.5, 5]} fov={65} />
+        <fog attach="fog" args={[bgColor, 11, 22]} />
+        <PerspectiveCamera makeDefault position={[0, 0.2, 5.2]} fov={60} />
         <RoomLighting isDark={isDark} />
         <RoomShell isDark={isDark} />
       </Canvas>
