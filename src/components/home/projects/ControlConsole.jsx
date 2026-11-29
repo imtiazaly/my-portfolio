@@ -9,10 +9,13 @@ import {
   FiZap,
   FiGlobe,
   FiSmartphone,
+  FiSun,
+  FiMoon,
 } from "react-icons/fi";
 
 export default function ControlConsole({
   isDark,
+  onToggleRoomTheme,
   originFilter,
   setOriginFilter,
   platformFilter,
@@ -123,13 +126,37 @@ export default function ControlConsole({
 
         {/* Row 2: Platform Filters */}
         <div className="flex flex-wrap items-center justify-between gap-3 pt-3">
-          <span
-            className={`text-[11px] font-extrabold uppercase tracking-[0.22em] ${
-              isDark ? "text-cyan-300/80" : "text-indigo-600"
-            }`}
-          >
-            Platform Matrix
-          </span>
+          <div className="flex items-center gap-3">
+            <span
+              className={`text-[11px] font-extrabold uppercase tracking-[0.22em] ${
+                isDark ? "text-cyan-300/80" : "text-indigo-600"
+              }`}
+            >
+              Platform Matrix
+            </span>
+
+            <button
+              onClick={onToggleRoomTheme}
+              title="Toggle Control Room Lighting"
+              className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-[11px] font-extrabold tracking-wide border transition-all cursor-pointer ${
+                isDark
+                  ? "bg-[#1a1040] text-amber-300 border-amber-400/35 hover:border-amber-400 hover:shadow-[0_0_12px_rgba(251,191,36,0.25)]"
+                  : "bg-indigo-50 text-indigo-700 border-indigo-300 hover:bg-indigo-100"
+              }`}
+            >
+              {isDark ? (
+                <>
+                  <FiSun className="w-3.5 h-3.5" />
+                  <span>Lights: On</span>
+                </>
+              ) : (
+                <>
+                  <FiMoon className="w-3.5 h-3.5" />
+                  <span>Lights: Dim</span>
+                </>
+              )}
+            </button>
+          </div>
 
           <div className="flex flex-wrap items-center gap-2">
             {platformTabs

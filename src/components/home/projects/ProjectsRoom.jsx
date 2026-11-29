@@ -192,7 +192,9 @@ function RoomLighting({ isDark, accentColor }) {
 // --- Main Export ---
 export default function ProjectsRoom() {
   const { theme } = useTheme();
-  const isDark = theme === "dark";
+  const [roomDark, setRoomDark] = useState(theme === "dark");
+
+  const isDark = roomDark;
   const bgColor = isDark ? "#070316" : "#e8e4f5";
 
   const [originFilter, setOriginFilter] = useState("all");
@@ -203,6 +205,11 @@ export default function ProjectsRoom() {
   const [hoveredSlot, setHoveredSlot] = useState(null);
   const activeLightColor =
     hoveredSlot === 0 ? "#22d3ee" : hoveredSlot === 2 ? "#ec4899" : "#6366f1";
+
+  // Sync room theme whenever global site theme changes
+  useEffect(() => {
+    setRoomDark(theme === "dark");
+  }, [theme]);
 
   // Auto-cycle: all valid platforms of current origin -> then next valid origin
   useEffect(() => {
@@ -330,6 +337,7 @@ export default function ProjectsRoom() {
         />
         <ControlConsole
           isDark={isDark}
+          onToggleRoomTheme={() => setRoomDark((prev) => !prev)}
           originFilter={originFilter}
           setOriginFilter={setOriginFilter}
           platformFilter={platformFilter}
