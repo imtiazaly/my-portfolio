@@ -1,5 +1,6 @@
 import { useState, useMemo, useEffect } from "react";
 import ProjectScreens from "./ProjectScreens";
+import SideWallPortals from "./SideWallPortals";
 import projectsData from "../../../data/projects";
 import ControlConsole from "./ControlConsole";
 import { Canvas } from "@react-three/fiber";
@@ -339,6 +340,21 @@ export default function ProjectsRoom() {
           <RoomShell isDark={isDark} />
         </Canvas>
       </div>
+
+      <SideWallPortals
+        isDark={isDark}
+        totalCount={projectsData.length}
+        isCardHovered={hoveredSlot !== null}
+        companyCount={projectsData.filter((p) => p.type === "company").length}
+        internshipCount={
+          projectsData.filter((p) => p.type === "internship").length
+        }
+        personalCount={
+          projectsData.filter((p) => p.type === "web" || p.type === "mobile")
+            .length
+        }
+      />
+
       {/* Crisp Interactive Screens & Console Inside the Room */}
       <div className="relative z-10 w-full flex flex-col items-center">
         <ProjectScreens
